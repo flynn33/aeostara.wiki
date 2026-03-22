@@ -22,8 +22,8 @@ Source: `agentic-coding-policy.json` on branch `platform/ios`
     },
     {
       "id": "R003",
-      "name": "No Forsetti Dependency",
-      "description": "AeostaraDomain and AeostaraApp must not import any Forsetti modules. Aeostara domain remains host-agnostic.",
+      "name": "Forsetti Boundary Compliance",
+      "description": "This branch is an iOS-native realization branch. AeostaraDomain (contracts/algorithms) remains Forsetti-independent. AeostaraServices and AeostaraApp may integrate with the iOS Forsetti framework. Boundary rules: no framework modification, no direct module-to-module communication, no direct OS communication, no module-owned UI, framework-mediated I/O only.",
       "severity": "error"
     },
     {
@@ -71,11 +71,11 @@ Source: `agentic-coding-policy.json` on branch `platform/ios`
       },
       {
         "source": "AeostaraServices",
-        "must_not_include": ["ForsettiCore", "ForsettiPlatform", "ForsettiHostTemplate", "AeostaraApp"]
+        "must_not_include": ["AeostaraApp"]
       },
       {
         "source": "AeostaraApp",
-        "must_not_include": ["ForsettiCore", "ForsettiPlatform", "ForsettiHostTemplate"]
+        "must_not_include": []
       }
     ],
     "forbidden_in_shipped_paths": [

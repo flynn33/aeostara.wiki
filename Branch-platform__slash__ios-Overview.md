@@ -1,7 +1,7 @@
 # platform/ios Branch Wiki
 
-Last synced: 2026-03-22T13:52:47Z
-Source commit: `b4f241b89ccc902aecf8c271e1fa95aa71866a74`
+Last synced: 2026-03-22T14:26:17Z
+Source commit: `27a567a204c102ed40360fa2eea34ef16c752e03`
 
 ## Core
 - [README](Branch-platform__slash__ios-README)
