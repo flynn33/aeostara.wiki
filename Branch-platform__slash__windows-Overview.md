@@ -1,7 +1,7 @@
 # platform/windows Branch Wiki
 
-Last synced: 2026-03-22T14:33:16Z
-Source commit: `2142e3f7c292cce39dd11599fc1711592c346b20`
+Last synced: 2026-03-22T14:53:31Z
+Source commit: `29d0f4efc13c5ce34d7f2f56a2e6c98f86057cf9`
 
 ## Core
 - [README](Branch-platform__slash__windows-README)
