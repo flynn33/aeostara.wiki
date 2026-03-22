@@ -11,10 +11,12 @@
 - `specs/algorithms/repair_planning.pseudo.md`
 - `specs/algorithms/rollback.pseudo.md`
 - `specs/algorithms/verification.pseudo.md`
+- `specs/architecture/branch_native_realization_clarification.md`
 - `specs/architecture/branching_strategy.md`
 - `specs/architecture/compliance_rules.md`
 - `specs/architecture/native_target_architecture.md`
 - `specs/architecture/product_boundaries.md`
+- `specs/architecture/repo_branch_drift_matrix.md`
 - `specs/contracts/AuditEvent.schema.json`
 - `specs/contracts/DesiredState.schema.json`
 - `specs/contracts/DriftEvent.schema.json`
