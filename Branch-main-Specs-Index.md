@@ -1,5 +1,6 @@
 # Specs Index (main)
 
+- `specs/acceptance/acceptance_execution_model.md`
 - `specs/acceptance/acceptance_targets.md`
 - `specs/acceptance/compliance_checklist.md`
 - `specs/algorithms/PLANNED_AGNOSTIC_CORE_FILE_INDEX.md`

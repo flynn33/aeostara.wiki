@@ -1,7 +1,7 @@
 # main Branch Wiki
 
-Last synced: 2026-04-02T13:51:54Z
-Source commit: `c18b152e52f8bb4ec05ffcc51aa1f404144c71c0`
+Last synced: 2026-04-02T14:37:34Z
+Source commit: `f8778d096e7dcc6c4d36114fe04a555275492562`
 
 ## Core
 - [README](Branch-main-README)
@@ -48,6 +48,7 @@ Source commit: `c18b152e52f8bb4ec05ffcc51aa1f404144c71c0`
 - [Contract: RepairPlan](Branch-main-Contract-RepairPlan)
 - [Contract: RollbackPlan](Branch-main-Contract-RollbackPlan)
 - [Contract: VerificationResult](Branch-main-Contract-VerificationResult)
+- [Acceptance Execution Model](Branch-main-Acceptance-acceptance-execution-model)
 - [Acceptance Targets](Branch-main-Acceptance-acceptance-targets)
 - [Compliance Checklist](Branch-main-Acceptance-compliance-checklist)
 - [Specs Index (full listing)](Branch-main-Specs-Index)
