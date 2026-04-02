@@ -1,7 +1,7 @@
 # main Branch Wiki
 
-Last synced: 2026-03-22T14:26:38Z
-Source commit: `9eb4a9dd6528344c7fe4429e73b5c5ed5174ebc9`
+Last synced: 2026-04-02T13:51:54Z
+Source commit: `c18b152e52f8bb4ec05ffcc51aa1f404144c71c0`
 
 ## Core
 - [README](Branch-main-README)
@@ -15,9 +15,12 @@ Source commit: `9eb4a9dd6528344c7fe4429e73b5c5ed5174ebc9`
 - [Branch Native Realization Clarification](Branch-main-Arch-branch-native-realization-clarification)
 - [Branching Strategy](Branch-main-Arch-branching-strategy)
 - [Compliance Rules](Branch-main-Arch-compliance-rules)
+- [Future Repo Split Plan](Branch-main-Arch-future-repo-split-plan)
 - [Native Target Architecture](Branch-main-Arch-native-target-architecture)
 - [Product Boundaries](Branch-main-Arch-product-boundaries)
 - [Repo Branch Drift Matrix](Branch-main-Arch-repo-branch-drift-matrix)
+- [Repo Role And Scope](Branch-main-Arch-repo-role-and-scope)
+- [Roadmap Separation](Branch-main-Arch-roadmap-separation)
 
 ## Specifications
 - [Algorithm: Audit](Branch-main-Algo-audit)

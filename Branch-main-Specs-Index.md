@@ -2,6 +2,7 @@
 
 - `specs/acceptance/acceptance_targets.md`
 - `specs/acceptance/compliance_checklist.md`
+- `specs/algorithms/PLANNED_AGNOSTIC_CORE_FILE_INDEX.md`
 - `specs/algorithms/audit.pseudo.md`
 - `specs/algorithms/backup.pseudo.md`
 - `specs/algorithms/drift_analysis.pseudo.md`
@@ -14,9 +15,12 @@
 - `specs/architecture/branch_native_realization_clarification.md`
 - `specs/architecture/branching_strategy.md`
 - `specs/architecture/compliance_rules.md`
+- `specs/architecture/future_repo_split_plan.md`
 - `specs/architecture/native_target_architecture.md`
 - `specs/architecture/product_boundaries.md`
 - `specs/architecture/repo_branch_drift_matrix.md`
+- `specs/architecture/repo_role_and_scope.md`
+- `specs/architecture/roadmap_separation.md`
 - `specs/contracts/AuditEvent.schema.json`
 - `specs/contracts/DesiredState.schema.json`
 - `specs/contracts/DriftEvent.schema.json`
