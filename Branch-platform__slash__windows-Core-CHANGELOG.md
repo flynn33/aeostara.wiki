@@ -1,5 +1,20 @@
 # Changelog
 
+[Back to Branch Overview](Branch-platform__slash__windows-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/windows` |
+| Source | `CHANGELOG.md` |
+| Commit | `0b5072181eb0` |
+| Synced (UTC) | 2026-04-11T21:36:21Z |
+
+---
+
+## Source Content
+
+# Changelog
+
 All notable changes to Aeostara will be documented in this file.
 
 ## [0.1.0] - 2026-03-20

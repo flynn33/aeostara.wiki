@@ -1,3 +1,18 @@
+# Acceptance: Acceptance Targets
+
+[Back to Branch Overview](Branch-platform__slash__windows-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/windows` |
+| Source | `specs/acceptance/acceptance_targets.md` |
+| Commit | `0b5072181eb0` |
+| Synced (UTC) | 2026-04-11T21:36:21Z |
+
+---
+
+## Source Content
+
 # Acceptance Targets
 
 All downstream implementations must satisfy these ASH-conformance behaviors.

@@ -1,3 +1,18 @@
+# README
+
+[Back to Branch Overview](Branch-platform__slash__windows-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/windows` |
+| Source | `README.md` |
+| Commit | `0b5072181eb0` |
+| Synced (UTC) | 2026-04-11T21:36:21Z |
+
+---
+
+## Source Content
+
 # Aeostara (Windows Native Realization)
 
 **Downstream ASH-based healing platform** - Windows C++20 implementation

@@ -1,27 +1,77 @@
 # platform/windows Branch Wiki
 
-Last synced: 2026-04-11T18:03:02Z
-Source commit: `9db8612f21ad240f1ffc78ce820b12579dcbe190`
+> Windows native realization branch
+
+## Snapshot
+
+| Property | Value |
+|---|---|
+| Branch | `platform/windows` |
+| Commit | `0b5072181eb0` |
+| Synced (UTC) | 2026-04-11T21:36:21Z |
+| Profile | Windows native realization branch |
+
+## Branch Map
+
+```mermaid
+flowchart LR
+  ASH["ASH Upstream Authority"] --> MAIN["aeostara main (conformance)"]
+  MAIN --> BRANCH["platform/windows"]
+```
+
+## Coverage
+
+| Area | Count |
+|---|---:|
+| Core Docs | 4 |
+| Architecture Docs | 1 |
+| Algorithms | 0 |
+| Interfaces | 0 |
+| Contracts | 0 |
+| Acceptance Docs | 2 |
 
 ## Core
-- [README](Branch-platform__slash__windows-README)
-- [Changelog](Branch-platform__slash__windows-Changelog)
-- [License](Branch-platform__slash__windows-License)
+
+- [README](Branch-platform__slash__windows-Core-README)
+- [Changelog](Branch-platform__slash__windows-Core-CHANGELOG)
+- [License](Branch-platform__slash__windows-Core-LICENSE)
+- [Remediation Status](Branch-platform__slash__windows-Core-REMEDIATION-STATUS)
 
 ## Platform
-- [Platform README](Branch-platform__slash__windows-Platform-README)
-- [Platform Manifest](Branch-platform__slash__windows-Platform-Manifest)
-- [Governance Policy](Branch-platform__slash__windows-Governance-Policy)
+
+- [Governance Policy](Branch-platform__slash__windows-Policy-agentic-coding-policy)
+- [Windows Platform README](Branch-platform__slash__windows-Platform-README)
+- [Windows Platform Manifest](Branch-platform__slash__windows-Platform-PLATFORM-MANIFEST)
+
+## Architecture
+
+- [Wiki Automation](Branch-platform__slash__windows-Arch-wiki-automation)
 
 ## Specifications
-- [Acceptance Targets](Branch-platform__slash__windows-Acceptance-acceptance-targets)
-- [Branch Alignment Targets](Branch-platform__slash__windows-Acceptance-branch-alignment-targets)
-- [Specs Index (full listing)](Branch-platform__slash__windows-Specs-Index)
 
-## API / Module Reference
+- [Acceptance: Acceptance Targets](Branch-platform__slash__windows-Acceptance-acceptance-targets)
+- [Acceptance: Branch Alignment Targets](Branch-platform__slash__windows-Acceptance-branch-alignment-targets)
+- [Specs Index](Branch-platform__slash__windows-Specs-Index)
+
+## API
+
 - [C++ API Reference](Branch-platform__slash__windows-API-Reference)
 
 ## Status
-- [Phase 5 Closeout](Branch-platform__slash__windows-Phase-5-Closeout)
-- [Platform Status Matrix](Branch-platform__slash__windows-Platform-Status-Matrix)
 
+- [Phase 5 Closeout](Branch-platform__slash__windows-Status-PHASE-5-CLOSEOUT)
+- [Platform Status Matrix](Branch-platform__slash__windows-Status-PLATFORM-STATUS-MATRIX)
+
+## Repository Top-Level Folders
+
+- `Resources`
+- `Scripts`
+- `branch_profiles`
+- `ci`
+- `docs`
+- `examples`
+- `include`
+- `platform`
+- `specs`
+- `src`
+- `tests`

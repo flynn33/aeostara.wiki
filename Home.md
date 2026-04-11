@@ -14,7 +14,7 @@
 |---|---|---|---|
 | `main` | [Open](Branch-main-Overview) | 2026-04-11T21:36:00Z | `8ea5fdb8c6d9 `|
 | `platform/ios` | [Open](Branch-platform__slash__ios-Overview) | - | `- `|
-| `platform/windows` | [Open](Branch-platform__slash__windows-Overview) | - | `- `|
+| `platform/windows` | [Open](Branch-platform__slash__windows-Overview) | 2026-04-11T21:36:21Z | `0b5072181eb0 `|
 
 ## Automated Maintenance
 

@@ -1,3 +1,18 @@
+# Windows Platform README
+
+[Back to Branch Overview](Branch-platform__slash__windows-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/windows` |
+| Source | `platform/windows/README.md` |
+| Commit | `0b5072181eb0` |
+| Synced (UTC) | 2026-04-11T21:36:21Z |
+
+---
+
+## Source Content
+
 # Aeostara — Windows Platform Target
 
 ## Status: Reference Implementation (v0.1.0)
