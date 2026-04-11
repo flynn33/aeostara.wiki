@@ -1,23 +1,38 @@
-# Contract: EncodedState (main)
+# Contract: Encodedstate
 
-Source: `specs/contracts/EncodedState.schema.json` on branch `main`
+[Back to Branch Overview](Branch-main-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `main` |
+| Source | `specs/contracts/EncodedState.schema.json` |
+| Commit | `8ea5fdb8c6d9` |
+| Synced (UTC) | 2026-04-11T21:36:00Z |
+
+---
+
+## JSON Payload
 
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "EncodedState",
-  "description": "Flattened canonical representations of observed and desired states for drift comparison. Keys are dot-paths, values are the leaf values at those paths.",
+  "title": "EncodedStateLegacy",
+  "description": "Deprecated legacy artifact retained for historical/helper compatibility. This schema is non-authoritative and must not be used as semantic truth.",
+  "x-status": "legacy-non-authoritative",
+  "x-replacement": "AshSemanticState.schema.json",
   "type": "object",
   "properties": {
     "observed": {
       "type": "object",
-      "description": "Flattened map of observed state (dot-path keys to values)",
-      "additionalProperties": true
+      "description": "Legacy flattened observed map."
     },
     "desired": {
       "type": "object",
-      "description": "Flattened map of desired state (dot-path keys to values)",
-      "additionalProperties": true
+      "description": "Legacy flattened desired map."
+    },
+    "deprecatedSince": {
+      "type": "string",
+      "format": "date"
     }
   },
   "required": ["observed", "desired"],

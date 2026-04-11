@@ -1,8 +1,22 @@
-# Aeostara Wiki
+# Aeostara Knowledge Base
 
-Branch-scoped documentation synced automatically from repository updates.
+> Comprehensive branch-scoped documentation synchronized from the repository.
 
-## Branches
-- [`main`](Branch-main-Overview)
-- [`platform/ios`](Branch-platform__slash__ios-Overview)
-- [`platform/windows`](Branch-platform__slash__windows-Overview)
+## Quick Start
+
+1. Open the branch overview for the branch you are working in.
+2. Use Architecture/Specifications pages for semantic source tracing.
+3. Use API Reference pages for implementation-facing module details.
+
+## Branch Dashboards
+
+| Branch | Overview | Last Sync (UTC) | Commit |
+|---|---|---|---|
+| `main` | [Open](Branch-main-Overview) | 2026-04-11T21:36:00Z | `8ea5fdb8c6d9 `|
+| `platform/ios` | [Open](Branch-platform__slash__ios-Overview) | - | `- `|
+| `platform/windows` | [Open](Branch-platform__slash__windows-Overview) | - | `- `|
+
+## Automated Maintenance
+
+Wiki content is maintained by the **Wiki Agent** workflow (`.github/workflows/wiki-sync.yml`).
+For branch-wide periodic refreshes, use the **Wiki Maintenance Sweep** workflow.

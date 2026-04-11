@@ -1,30 +1,54 @@
-# Contract: VerificationResult (main)
+# Contract: Verificationresult
 
-Source: `specs/contracts/VerificationResult.schema.json` on branch `main`
+[Back to Branch Overview](Branch-main-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `main` |
+| Source | `specs/contracts/VerificationResult.schema.json` |
+| Commit | `8ea5fdb8c6d9` |
+| Synced (UTC) | 2026-04-11T21:36:00Z |
+
+---
+
+## JSON Payload
 
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "VerificationResult",
-  "description": "Outcome of post-repair verification",
+  "description": "Post-execution verification result for ASH-aligned recovery outcomes.",
   "type": "object",
   "properties": {
     "success": {
-      "type": "boolean",
-      "description": "Whether verification passed"
-    },
-    "failedChecks": {
-      "type": "array",
-      "items": { "type": "string" },
-      "description": "List of checks that failed (empty if success)"
+      "type": "boolean"
     },
     "verifiedAt": {
       "type": "string",
-      "format": "date-time",
-      "description": "ISO 8601 timestamp of verification"
+      "format": "date-time"
+    },
+    "verificationStage": {
+      "type": "string",
+      "enum": ["POST_EXECUTION", "POST_FALLBACK", "POST_CONTAINMENT_CHECK"]
+    },
+    "resultingSystemStateClass": {
+      "type": "string",
+      "enum": ["STABLE", "UNSTABLE", "CORRECTABLE", "DEGRADED", "CONTAINED", "FAILED", "SAFE_HALT"]
+    },
+    "failedChecks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ruleIDs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     }
   },
-  "required": ["success", "failedChecks", "verifiedAt"],
+  "required": ["success", "verifiedAt", "verificationStage", "resultingSystemStateClass", "failedChecks"],
   "additionalProperties": false
 }
 ```

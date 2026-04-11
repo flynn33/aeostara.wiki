@@ -1,47 +1,36 @@
-# Drift Analysis
+# Algorithm: Drift Analysis
 
-Compares encoded observed and desired states to produce a list of DriftEvents.
+[Back to Branch Overview](Branch-main-Overview)
 
-## analyzeDrift(encoded) → List[DriftEvent]
+| Field | Value |
+|---|---|
+| Branch | `main` |
+| Source | `specs/algorithms/drift_analysis.pseudo.md` |
+| Commit | `8ea5fdb8c6d9` |
+| Synced (UTC) | 2026-04-11T21:36:00Z |
 
-```
-drifts ← empty list
+---
 
-// Check for ValueChanged and KeyRemoved
-FOR EACH (key, observedValue) IN encoded.observed:
-  IF key NOT IN encoded.desired:
-    drifts.add(DriftEvent(
-      keyPath = key,
-      type = KeyRemoved,
-      observedValue = observedValue,
-      desiredValue = null,
-      description = "Key exists in observed but not in desired"
-    ))
-  ELSE IF observedValue != encoded.desired[key]:
-    drifts.add(DriftEvent(
-      keyPath = key,
-      type = ValueChanged,
-      observedValue = observedValue,
-      desiredValue = encoded.desired[key],
-      description = "Value differs between observed and desired"
-    ))
+## Source Content
 
-// Check for KeyAdded
-FOR EACH (key, desiredValue) IN encoded.desired:
-  IF key NOT IN encoded.observed:
-    drifts.add(DriftEvent(
-      keyPath = key,
-      type = KeyAdded,
-      observedValue = null,
-      desiredValue = desiredValue,
-      description = "Key exists in desired but not in observed"
-    ))
+# Drift Analysis (Legacy Helper)
 
-RETURN drifts
-```
+Status: legacy helper only.
 
-## hasDrift(encoded) → Boolean
+This file may be used to extract superficial observed-vs-intent differences as execution evidence. It is explicitly non-authoritative for semantic decisions.
 
-```
-RETURN analyzeDrift(encoded) is NOT empty
+All semantic decisions must flow through:
+
+- `state_normalization.pseudo.md`
+- `state_to_ash_mapping.pseudo.md`
+- `ash_diagnostic_evaluation.pseudo.md`
+- `state_classification.pseudo.md`
+- `recovery_category_selection.pseudo.md`
+
+## produce_drift_evidence(observed_state, desired_intent) -> list
+
+```text
+FUNCTION produce_drift_evidence(observed_state, desired_intent):
+  RETURN shallow_or_deep_diff(observed_state, desired_intent)
+END FUNCTION
 ```

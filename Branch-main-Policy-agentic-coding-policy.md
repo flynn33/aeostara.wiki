@@ -1,0 +1,89 @@
+# Governance Policy
+
+[Back to Branch Overview](Branch-main-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `main` |
+| Source | `agentic-coding-policy.json` |
+| Commit | `8ea5fdb8c6d9` |
+| Synced (UTC) | 2026-04-11T21:36:00Z |
+
+---
+
+## JSON Payload
+
+```json
+{
+  "schemaVersion": "3.0",
+  "policyName": "Aeostara Downstream ASH Conformance Policy",
+  "policyScope": "downstream-conformance-repo",
+  "description": "Governance policy for Aeostara as a downstream ASH-based conformance and execution-spec repository.",
+  "rules": [
+    {
+      "id": "R001",
+      "name": "ASH Upstream Authority",
+      "description": "ASH semantic specifications are immutable upstream authority. Aeostara must not redefine semantic truth for validity, classification, recoverability, fallback, containment, or safe halt.",
+      "severity": "error"
+    },
+    {
+      "id": "R002",
+      "name": "Diagnosis-First Semantics",
+      "description": "Top-level flow must be diagnosis/classification/recoverability-first. Diff-first logic may exist only as subordinate helper evidence.",
+      "severity": "error"
+    },
+    {
+      "id": "R003",
+      "name": "Recoverability-Driven Planning",
+      "description": "Recovery planning must derive from ASH-aligned state class and recoverability category; CRUD action lists cannot be top-level semantic authority.",
+      "severity": "error"
+    },
+    {
+      "id": "R004",
+      "name": "Escalation Envelope Completeness",
+      "description": "Fallback, containment, and safe-halt pathways must be explicit and deterministic.",
+      "severity": "error"
+    },
+    {
+      "id": "R005",
+      "name": "Policy and Safety Gates",
+      "description": "Policy gating, backup, verification, rollback, and audit are mandatory execution constraints for mutation-capable flows.",
+      "severity": "error"
+    },
+    {
+      "id": "R006",
+      "name": "Determinism",
+      "description": "Equivalent inputs must produce equivalent diagnostics, classification, recovery category, and plan shape.",
+      "severity": "error"
+    },
+    {
+      "id": "R007",
+      "name": "Legacy Contract Demotion",
+      "description": "Legacy drift-first contracts must remain marked non-authoritative when retained for helper/historical compatibility.",
+      "severity": "error"
+    },
+    {
+      "id": "R008",
+      "name": "Repository Scope",
+      "description": "This repository contains conformance specs/contracts/algorithms/interfaces/acceptance/CI and does not define platform build systems or shipped runtime binaries.",
+      "severity": "error"
+    }
+  ],
+  "scope_constraints": {
+    "repo_contains": [
+      "specs/contracts/ - downstream ASH-aligned contracts",
+      "specs/algorithms/ - downstream orchestration and helper algorithms",
+      "specs/interfaces/ - execution boundary interfaces",
+      "specs/acceptance/ - conformance targets and traceability",
+      "specs/architecture/ - authority and scope docs",
+      "fixtures/ - deterministic scenario fixtures",
+      "ci/ - conformance and schema automation"
+    ],
+    "repo_does_not_contain": [
+      "Upstream ASH semantic modifications",
+      "Platform-specific release build ownership",
+      "Any artifact claiming legacy diff-first semantics are authoritative"
+    ]
+  }
+}
+```
