@@ -1,3 +1,4 @@
 # Specs Index (platform/windows)
 
-No `specs/` directory is present on this branch.
+- `specs/acceptance/acceptance_targets.md`
+- `specs/acceptance/branch_alignment_targets.md`
