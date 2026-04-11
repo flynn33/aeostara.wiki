@@ -1,26 +1,59 @@
 # platform/ios Branch Wiki
 
-Last synced: 2026-04-11T18:03:14Z
-Source commit: `ccf9fb7575a6ee19c345271d1de7d98824924fbe`
+> iOS native realization branch
+
+## Snapshot
+
+| Property | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:29Z |
+| Profile | iOS native realization branch |
+
+## Branch Map
+
+```mermaid
+flowchart LR
+  ASH["ASH Upstream Authority"] --> MAIN["aeostara main (conformance)"]
+  MAIN --> BRANCH["platform/ios"]
+```
+
+## Coverage
+
+| Area | Count |
+|---|---:|
+| Core Docs | 4 |
+| Architecture Docs | 5 |
+| Algorithms | 9 |
+| Interfaces | 5 |
+| Contracts | 11 |
+| Acceptance Docs | 3 |
 
 ## Core
-- [README](Branch-platform__slash__ios-README)
-- [Changelog](Branch-platform__slash__ios-Changelog)
-- [License](Branch-platform__slash__ios-License)
+
+- [README](Branch-platform__slash__ios-Core-README)
+- [Changelog](Branch-platform__slash__ios-Core-CHANGELOG)
+- [License](Branch-platform__slash__ios-Core-LICENSE)
+- [Remediation Status](Branch-platform__slash__ios-Core-REMEDIATION-STATUS)
 
 ## Platform
-- [Platform README](Branch-platform__slash__ios-Platform-README)
-- [Platform Policy](Branch-platform__slash__ios-Platform-Policy)
-- [Platform Manifest](Branch-platform__slash__ios-Platform-Manifest)
-- [Governance Policy](Branch-platform__slash__ios-Governance-Policy)
+
+- [Governance Policy](Branch-platform__slash__ios-Policy-agentic-coding-policy)
+- [iOS Platform README](Branch-platform__slash__ios-Platform-README)
+- [Apple Platform Policy](Branch-platform__slash__ios-Platform-platform-policy-apple)
+- [iOS Platform Manifest](Branch-platform__slash__ios-Platform-PLATFORM-MANIFEST)
 
 ## Architecture
+
 - [Branching Strategy](Branch-platform__slash__ios-Arch-branching-strategy)
 - [Compliance Rules](Branch-platform__slash__ios-Arch-compliance-rules)
 - [Native Target Architecture](Branch-platform__slash__ios-Arch-native-target-architecture)
 - [Product Boundaries](Branch-platform__slash__ios-Arch-product-boundaries)
+- [Wiki Automation](Branch-platform__slash__ios-Arch-wiki-automation)
 
 ## Specifications
+
 - [Algorithm: Audit](Branch-platform__slash__ios-Algo-audit)
 - [Algorithm: Backup](Branch-platform__slash__ios-Algo-backup)
 - [Algorithm: Drift Analysis](Branch-platform__slash__ios-Algo-drift-analysis)
@@ -30,31 +63,43 @@ Source commit: `ccf9fb7575a6ee19c345271d1de7d98824924fbe`
 - [Algorithm: Repair Planning](Branch-platform__slash__ios-Algo-repair-planning)
 - [Algorithm: Rollback](Branch-platform__slash__ios-Algo-rollback)
 - [Algorithm: Verification](Branch-platform__slash__ios-Algo-verification)
-- [Interface: IAuditSink](Branch-platform__slash__ios-Interface-IAuditSink)
-- [Interface: IBackupProvider](Branch-platform__slash__ios-Interface-IBackupProvider)
-- [Interface: IConfigAdapter](Branch-platform__slash__ios-Interface-IConfigAdapter)
-- [Interface: IFileSystem](Branch-platform__slash__ios-Interface-IFileSystem)
-- [Interface: IHealingEngine](Branch-platform__slash__ios-Interface-IHealingEngine)
-- [Contract: AuditEvent](Branch-platform__slash__ios-Contract-AuditEvent)
-- [Contract: DesiredState](Branch-platform__slash__ios-Contract-DesiredState)
-- [Contract: DriftEvent](Branch-platform__slash__ios-Contract-DriftEvent)
-- [Contract: EncodedState](Branch-platform__slash__ios-Contract-EncodedState)
+- [Interface: Iauditsink](Branch-platform__slash__ios-Interface-IAuditSink)
+- [Interface: Ibackupprovider](Branch-platform__slash__ios-Interface-IBackupProvider)
+- [Interface: Iconfigadapter](Branch-platform__slash__ios-Interface-IConfigAdapter)
+- [Interface: Ifilesystem](Branch-platform__slash__ios-Interface-IFileSystem)
+- [Interface: Ihealingengine](Branch-platform__slash__ios-Interface-IHealingEngine)
+- [Contract: Auditevent](Branch-platform__slash__ios-Contract-AuditEvent)
+- [Contract: Desiredstate](Branch-platform__slash__ios-Contract-DesiredState)
+- [Contract: Driftevent](Branch-platform__slash__ios-Contract-DriftEvent)
+- [Contract: Encodedstate](Branch-platform__slash__ios-Contract-EncodedState)
 - [Contract: Invariant](Branch-platform__slash__ios-Contract-Invariant)
-- [Contract: ModuleManifest](Branch-platform__slash__ios-Contract-ModuleManifest)
-- [Contract: ObservedState](Branch-platform__slash__ios-Contract-ObservedState)
-- [Contract: RepairAction](Branch-platform__slash__ios-Contract-RepairAction)
-- [Contract: RepairPlan](Branch-platform__slash__ios-Contract-RepairPlan)
-- [Contract: RollbackPlan](Branch-platform__slash__ios-Contract-RollbackPlan)
-- [Contract: VerificationResult](Branch-platform__slash__ios-Contract-VerificationResult)
-- [Acceptance Targets](Branch-platform__slash__ios-Acceptance-acceptance-targets)
-- [Branch Alignment Targets](Branch-platform__slash__ios-Acceptance-branch-alignment-targets)
-- [Compliance Checklist](Branch-platform__slash__ios-Acceptance-compliance-checklist)
-- [Specs Index (full listing)](Branch-platform__slash__ios-Specs-Index)
+- [Contract: Modulemanifest](Branch-platform__slash__ios-Contract-ModuleManifest)
+- [Contract: Observedstate](Branch-platform__slash__ios-Contract-ObservedState)
+- [Contract: Repairaction](Branch-platform__slash__ios-Contract-RepairAction)
+- [Contract: Repairplan](Branch-platform__slash__ios-Contract-RepairPlan)
+- [Contract: Rollbackplan](Branch-platform__slash__ios-Contract-RollbackPlan)
+- [Contract: Verificationresult](Branch-platform__slash__ios-Contract-VerificationResult)
+- [Acceptance: Acceptance Targets](Branch-platform__slash__ios-Acceptance-acceptance-targets)
+- [Acceptance: Branch Alignment Targets](Branch-platform__slash__ios-Acceptance-branch-alignment-targets)
+- [Acceptance: Compliance Checklist](Branch-platform__slash__ios-Acceptance-compliance-checklist)
+- [Specs Index](Branch-platform__slash__ios-Specs-Index)
 
-## API / Module Reference
+## API
+
 - [Swift Module Reference](Branch-platform__slash__ios-API-Reference)
 
 ## Status
-- [Phase 5 Closeout](Branch-platform__slash__ios-Phase-5-Closeout)
-- [Platform Status Matrix](Branch-platform__slash__ios-Platform-Status-Matrix)
 
+- [Phase 5 Closeout](Branch-platform__slash__ios-Status-PHASE-5-CLOSEOUT)
+- [Platform Status Matrix](Branch-platform__slash__ios-Status-PLATFORM-STATUS-MATRIX)
+
+## Repository Top-Level Folders
+
+- `Sources`
+- `Tests`
+- `_quarantine`
+- `branch_profiles`
+- `ci`
+- `fixtures`
+- `platform`
+- `specs`

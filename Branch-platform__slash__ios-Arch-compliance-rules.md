@@ -1,5 +1,20 @@
 # Compliance Rules
 
+[Back to Branch Overview](Branch-platform__slash__ios-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Source | `specs/architecture/compliance_rules.md` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:28Z |
+
+---
+
+## Source Content
+
+# Compliance Rules
+
 ## Shipped Product Rules
 
 1. **Native only** — shipped product must be a native compiled binary

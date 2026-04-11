@@ -1,5 +1,18 @@
 # Specs Index (platform/ios)
 
+[Back to Branch Overview](Branch-platform__slash__ios-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:29Z |
+| Total Spec Files | 33 |
+
+---
+
+## Files
+
 - `specs/acceptance/acceptance_targets.md`
 - `specs/acceptance/branch_alignment_targets.md`
 - `specs/acceptance/compliance_checklist.md`
@@ -16,6 +29,7 @@
 - `specs/architecture/compliance_rules.md`
 - `specs/architecture/native_target_architecture.md`
 - `specs/architecture/product_boundaries.md`
+- `specs/architecture/wiki_automation.md`
 - `specs/contracts/AuditEvent.schema.json`
 - `specs/contracts/DesiredState.schema.json`
 - `specs/contracts/DriftEvent.schema.json`

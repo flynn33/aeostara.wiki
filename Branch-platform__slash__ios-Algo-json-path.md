@@ -1,3 +1,18 @@
+# Algorithm: Json Path
+
+[Back to Branch Overview](Branch-platform__slash__ios-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Source | `specs/algorithms/json_path.pseudo.md` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:28Z |
+
+---
+
+## Source Content
+
 # JSON Path Operations
 
 Dot-path utilities for getting, setting, checking existence, flattening, and unflattening nested JSON objects.

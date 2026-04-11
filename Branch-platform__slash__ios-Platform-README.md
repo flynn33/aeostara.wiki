@@ -1,3 +1,18 @@
+# iOS Platform README
+
+[Back to Branch Overview](Branch-platform__slash__ios-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Source | `platform/ios/README.md` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:28Z |
+
+---
+
+## Source Content
+
 # Aeostara for iOS — Platform Details
 
 **Status**: Source-complete (Swift/SwiftUI/SwiftPM), build-unverified

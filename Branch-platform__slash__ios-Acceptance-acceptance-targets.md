@@ -1,3 +1,18 @@
+# Acceptance: Acceptance Targets
+
+[Back to Branch Overview](Branch-platform__slash__ios-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Source | `specs/acceptance/acceptance_targets.md` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:28Z |
+
+---
+
+## Source Content
+
 # Acceptance Targets
 
 All downstream implementations must satisfy these ASH-conformance behaviors.

@@ -1,3 +1,18 @@
+# Interface: Iconfigadapter
+
+[Back to Branch Overview](Branch-platform__slash__ios-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Source | `specs/interfaces/IConfigAdapter.pseudo.md` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:28Z |
+
+---
+
+## Source Content
+
 # IConfigAdapter Interface
 
 Bridges file-specific I/O concerns with the core healing engine. Each config format (JSON, future YAML, etc.) has its own adapter implementation.

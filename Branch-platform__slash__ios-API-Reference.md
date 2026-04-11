@@ -1,5 +1,17 @@
 # Swift Module Reference (platform/ios)
 
+[Back to Branch Overview](Branch-platform__slash__ios-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:29Z |
+
+---
+
+# Swift Module Reference (platform/ios)
+
 Auto-generated from Swift source files.
 
 ## Package.swift Summary
@@ -138,4 +150,3 @@ Auto-generated from Swift source files.
 - `AeostaraUITests.swift`
 
 ---
-

@@ -13,7 +13,7 @@
 | Branch | Overview | Last Sync (UTC) | Commit |
 |---|---|---|---|
 | `main` | [Open](Branch-main-Overview) | 2026-04-11T21:36:00Z | `8ea5fdb8c6d9 `|
-| `platform/ios` | [Open](Branch-platform__slash__ios-Overview) | - | `- `|
+| `platform/ios` | [Open](Branch-platform__slash__ios-Overview) | 2026-04-11T21:36:29Z | `0c931a7cbac3 `|
 | `platform/windows` | [Open](Branch-platform__slash__windows-Overview) | 2026-04-11T21:36:21Z | `0b5072181eb0 `|
 
 ## Automated Maintenance

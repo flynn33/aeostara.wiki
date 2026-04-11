@@ -1,3 +1,18 @@
+# Algorithm: Repair Planning
+
+[Back to Branch Overview](Branch-platform__slash__ios-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Source | `specs/algorithms/repair_planning.pseudo.md` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:28Z |
+
+---
+
+## Source Content
+
 # Repair Planning
 
 Converts drift events into a deterministic repair plan with a FNV-1a hashed plan ID.

@@ -1,3 +1,18 @@
+# Acceptance: Branch Alignment Targets
+
+[Back to Branch Overview](Branch-platform__slash__ios-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/ios` |
+| Source | `specs/acceptance/branch_alignment_targets.md` |
+| Commit | `0c931a7cbac3` |
+| Synced (UTC) | 2026-04-11T21:36:28Z |
+
+---
+
+## Source Content
+
 # Branch Alignment Targets
 
 ## Objective
