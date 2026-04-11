@@ -1,7 +1,7 @@
 # platform/ios Branch Wiki
 
-Last synced: 2026-03-22T14:26:17Z
-Source commit: `27a567a204c102ed40360fa2eea34ef16c752e03`
+Last synced: 2026-04-11T18:03:14Z
+Source commit: `ccf9fb7575a6ee19c345271d1de7d98824924fbe`
 
 ## Core
 - [README](Branch-platform__slash__ios-README)
@@ -47,6 +47,7 @@ Source commit: `27a567a204c102ed40360fa2eea34ef16c752e03`
 - [Contract: RollbackPlan](Branch-platform__slash__ios-Contract-RollbackPlan)
 - [Contract: VerificationResult](Branch-platform__slash__ios-Contract-VerificationResult)
 - [Acceptance Targets](Branch-platform__slash__ios-Acceptance-acceptance-targets)
+- [Branch Alignment Targets](Branch-platform__slash__ios-Acceptance-branch-alignment-targets)
 - [Compliance Checklist](Branch-platform__slash__ios-Acceptance-compliance-checklist)
 - [Specs Index (full listing)](Branch-platform__slash__ios-Specs-Index)
 

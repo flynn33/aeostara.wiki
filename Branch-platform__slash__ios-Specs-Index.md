@@ -1,6 +1,7 @@
 # Specs Index (platform/ios)
 
 - `specs/acceptance/acceptance_targets.md`
+- `specs/acceptance/branch_alignment_targets.md`
 - `specs/acceptance/compliance_checklist.md`
 - `specs/algorithms/audit.pseudo.md`
 - `specs/algorithms/backup.pseudo.md`
