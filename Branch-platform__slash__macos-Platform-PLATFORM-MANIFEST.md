@@ -1,0 +1,74 @@
+# macOS Platform Manifest
+
+[Back to Branch Overview](Branch-platform__slash__macos-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `platform/macos` |
+| Source | `platform/macos/PLATFORM_MANIFEST.json` |
+| Commit | `b992a4b7f7b0` |
+| Synced (UTC) | 2026-04-11T21:36:56Z |
+
+---
+
+## JSON Payload
+
+```json
+{
+  "platform": "macos",
+  "displayName": "Aeostara for macOS",
+  "status": "source-complete, build-unverified",
+  "version": "0.1.0",
+  "toolchain": {
+    "minimumTarget": "macOS 13.0",
+    "swift": "5.9+",
+    "buildSystem": "SwiftPM (Package.swift)"
+  },
+  "implementation": {
+    "language": "Swift (pure — no C++, no Objective-C++)",
+    "testFramework": "XCTest",
+    "dependencies": []
+  },
+  "modules": {
+    "domain": "AeostaraMacDomain (Sources/AeostaraMacDomain/) — 14 Swift files",
+    "services": "AeostaraMacServices (Sources/AeostaraMacServices/) — 2 Swift files",
+    "cli": "AeostaraMacCLI (Sources/AeostaraMacCLI/) — 3 Swift files",
+    "tests": "AeostaraMacTests (Tests/AeostaraMacTests/) — 12 Swift files + fixtures"
+  },
+  "shell": {
+    "type": "CLI",
+    "commands": ["validate", "diff", "heal"]
+  },
+  "ci": {
+    "buildWorkflow": "macos-build-test.yml",
+    "testTargets": ["AeostaraMacTests"]
+  },
+  "compliance": {
+    "nativeOnly": true,
+    "configFormat": "JSON-only",
+    "noPython": true,
+    "noYAML": true,
+    "noCpp": true,
+    "noObjCpp": true,
+    "noCMake": true,
+    "noVcpkg": true,
+    "noCatch2": true,
+    "noNlohmannJson": true,
+    "forsettiCompliant": true,
+    "allClassesFinal": true,
+    "foundationOnly": true
+  },
+  "quarantine": {
+    "path": "_quarantine/",
+    "contents": "Non-compliant reference artifacts from pre-remediation C++20 implementation",
+    "shipped": false
+  },
+  "acceptanceScenarios": [
+    "valid config / no drift",
+    "invalid config / parse error",
+    "policy blocked",
+    "successful repair",
+    "forced rollback"
+  ]
+}
+```

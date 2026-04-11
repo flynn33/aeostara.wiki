@@ -7,7 +7,7 @@
 | Branch | `platform/ios` |
 | Source | `agentic-coding-policy.json` |
 | Commit | `0c931a7cbac3` |
-| Synced (UTC) | 2026-04-11T21:36:28Z |
+| Synced (UTC) | 2026-04-11T21:36:56Z |
 
 ---
 
