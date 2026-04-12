@@ -6,7 +6,7 @@
 |---|---|
 | Branch | `platform/ios` |
 | Commit | `0c931a7cbac3` |
-| Synced (UTC) | 2026-04-11T21:36:56Z |
+| Synced (UTC) | 2026-04-12T05:12:26Z |
 
 ---
 
@@ -26,37 +26,108 @@ Auto-generated from Swift source files.
 
 ## Module: `AeostaraApp`
 
-**Files:**        3
+**Files:** 3
 
 ### Public API
 
-_No public declarations found (internal module)._
+**`AeostaraViewModel.swift`**
+- `final class AeostaraViewModel`
 
 ---
 
 ## Module: `AeostaraDomain`
 
-**Files:**       14
+**Files:** 14
 
 ### Public API
 
-_No public declarations found (internal module)._
+**`AeostaraError.swift`**
+- `enum AeostaraError`
+
+**`AnyCodable.swift`**
+- `struct AnyCodable`
+
+**`AuditTrail.swift`**
+- `final class AuditTrail`
+
+**`BackupManager.swift`**
+- `final class BackupManager`
+
+**`Contracts.swift`**
+- `enum ActionType`
+- `struct AuditEvent`
+- `enum AuditEventType`
+- `struct DesiredState`
+- `struct DiffResult`
+- `struct DriftEvent`
+- `enum DriftType`
+- `struct EncodedState`
+- `struct HealResult`
+- `struct Invariant`
+- `struct ModuleManifest`
+- `struct ObservedState`
+- `struct PolicyDecision`
+- `struct RepairAction`
+- `struct RepairPlan`
+- `struct RollbackPlan`
+- `enum Severity`
+- `struct ValidationResult`
+- `struct VerificationResult`
+
+**`DriftAnalyzer.swift`**
+- `final class DriftAnalyzer`
+
+**`HealingEngine.swift`**
+- `final class HealingEngine`
+
+**`InvariantParser.swift`**
+- `final class InvariantParser`
+
+**`JsonPath.swift`**
+- `enum JsonPath`
+
+**`PolicyEvaluator.swift`**
+- `final class PolicyEvaluator`
+
+**`Protocols.swift`**
+- `protocol IAuditSink`
+- `protocol IBackupProvider`
+- `protocol IConfigAdapter`
+- `protocol IFileSystem`
+- `protocol IHealingEngine`
+
+**`RepairPlanner.swift`**
+- `enum FNV1a`
+- `final class RepairPlanner`
+
+**`RollbackManager.swift`**
+- `final class RollbackManager`
+
+**`Verification.swift`**
+- `final class Verification`
 
 ---
 
 ## Module: `AeostaraServices`
 
-**Files:**        3
+**Files:** 3
 
 ### Public API
 
-_No public declarations found (internal module)._
+**`DocumentImporter.swift`**
+- `final class DocumentImporter`
+
+**`JsonConfigAdapter.swift`**
+- `final class JsonConfigAdapter`
+
+**`SandboxFileSystem.swift`**
+- `final class SandboxFileSystem`
 
 ---
 
 ## Test Module: `AeostaraTests`
 
-**Test files:**       11
+**Test files:** 11
 
 - `AcceptanceTests.swift`
 - `AuditTrailTests.swift`
@@ -74,7 +145,7 @@ _No public declarations found (internal module)._
 
 ## Test Module: `AeostaraUITests`
 
-**Test files:**        1
+**Test files:** 1
 
 - `AeostaraUITests.swift`
 

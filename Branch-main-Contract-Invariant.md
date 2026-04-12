@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/contracts/Invariant.schema.json` |
 | Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-04-11T21:36:56Z |
+| Synced (UTC) | 2026-04-12T05:12:25Z |
 
 ---
 
