@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/architecture/compliance_rules.md` |
 | Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-04-14T05:12:03Z |
+| Synced (UTC) | 2026-04-15T05:12:24Z |
 
 ---
 

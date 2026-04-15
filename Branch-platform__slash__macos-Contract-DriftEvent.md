@@ -7,7 +7,7 @@
 | Branch | `platform/macos` |
 | Source | `specs/contracts/DriftEvent.schema.json` |
 | Commit | `b992a4b7f7b0` |
-| Synced (UTC) | 2026-04-14T05:12:03Z |
+| Synced (UTC) | 2026-04-15T05:12:24Z |
 
 ---
 
