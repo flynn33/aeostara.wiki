@@ -7,7 +7,7 @@
 | Branch | `platform/ios` |
 | Source | `specs/architecture/compliance_rules.md` |
 | Commit | `0c931a7cbac3` |
-| Synced (UTC) | 2026-04-15T05:12:25Z |
+| Synced (UTC) | 2026-04-16T05:16:52Z |
 
 ---
 
