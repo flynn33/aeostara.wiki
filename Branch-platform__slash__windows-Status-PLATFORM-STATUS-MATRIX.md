@@ -7,6 +7,6 @@
 | Branch | `platform/windows` |
 | Source | `PLATFORM_STATUS_MATRIX.md` |
 | Commit | `0b5072181eb0` |
-| Synced (UTC) | 2026-04-16T05:16:51Z |
+| Synced (UTC) | 2026-04-17T05:16:09Z |
 
 > No source file found at `PLATFORM_STATUS_MATRIX.md` on this branch.
