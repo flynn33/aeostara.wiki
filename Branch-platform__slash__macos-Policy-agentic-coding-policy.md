@@ -7,7 +7,7 @@
 | Branch | `platform/macos` |
 | Source | `agentic-coding-policy.json` |
 | Commit | `b992a4b7f7b0` |
-| Synced (UTC) | 2026-04-19T05:15:49Z |
+| Synced (UTC) | 2026-04-20T05:23:03Z |
 
 ---
 
