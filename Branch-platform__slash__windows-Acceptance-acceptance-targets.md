@@ -7,7 +7,7 @@
 | Branch | `platform/windows` |
 | Source | `specs/acceptance/acceptance_targets.md` |
 | Commit | `0b5072181eb0` |
-| Synced (UTC) | 2026-05-01T05:34:50Z |
+| Synced (UTC) | 2026-05-02T05:21:19Z |
 
 ---
 

@@ -7,7 +7,7 @@
 | Branch | `platform/ios` |
 | Source | `platform/ios/docs/platform_policy_apple.md` |
 | Commit | `0c931a7cbac3` |
-| Synced (UTC) | 2026-05-01T05:34:51Z |
+| Synced (UTC) | 2026-05-02T05:21:20Z |
 
 ---
 
