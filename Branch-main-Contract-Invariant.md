@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/Invariant.schema.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -16,54 +16,29 @@
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "PolicyConstraint",
-  "description": "Authoritative downstream policy-gate constraint contract built under the ASH Pattern System. Constraints govern execution gates while ASH supplies validity/admissibility semantics.",
-  "x-ash-role": "authoritative-downstream-policy-constraint",
-  "x-upstream-contract": "StateValidityDiagnostic.schema.json",
+  "title": "Invariant",
+  "description": "ASH invariant reference.",
   "type": "object",
   "properties": {
     "invariantID": {
       "type": "string"
     },
-    "name": {
+    "conformanceCategory": {
       "type": "string"
     },
-    "description": {
+    "sourceReference": {
       "type": "string"
     },
-    "severity": {
-      "type": "string",
-      "enum": ["low", "medium", "high", "critical"],
-      "default": "medium"
-    },
-    "expression": {
-      "type": "string"
-    },
-    "appliesTo": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
-    },
-    "autoRemediate": {
-      "type": "boolean",
-      "default": false
-    },
-    "ashBinding": {
-      "type": "object",
-      "properties": {
-        "policyGateID": {
-          "type": "string"
-        },
-        "diagnosticDimension": {
-          "type": "string"
-        }
-      },
-      "required": ["policyGateID", "diagnosticDimension"],
-      "additionalProperties": false
+    "diagnosticRule": {
+      "$ref": "RuleReference.schema.json"
     }
   },
-  "required": ["invariantID", "name", "expression", "ashBinding"],
+  "required": [
+    "invariantID",
+    "conformanceCategory",
+    "sourceReference",
+    "diagnosticRule"
+  ],
   "additionalProperties": false
 }
 ```

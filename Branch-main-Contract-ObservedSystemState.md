@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/ObservedSystemState.schema.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -17,54 +17,32 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ObservedSystemState",
-  "description": "Captured observed runtime/system state before semantic normalization.",
+  "description": "Platform-neutral observed system state.",
   "type": "object",
   "properties": {
-    "observationID": {
+    "observedSystemStateID": {
       "type": "string"
     },
-    "observedAt": {
-      "type": "string",
-      "format": "date-time"
+    "documentReference": {
+      "$ref": "JsonDocumentReference.schema.json"
     },
-    "sourceContext": {
-      "type": "object",
-      "properties": {
-        "targetRealm": {
-          "type": "string"
-        },
-        "adapterID": {
-          "type": "string"
-        },
-        "artifactReferences": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        }
+    "surfaceDifferences": {
+      "type": "array",
+      "items": {
+        "$ref": "SurfaceDifference.schema.json"
       },
-      "required": ["targetRealm", "adapterID"],
-      "additionalProperties": false
+      "minItems": 0
     },
-    "rawState": {
-      "type": "object",
-      "additionalProperties": true
-    },
-    "integrity": {
-      "type": "object",
-      "properties": {
-        "sourceHash": {
-          "type": "string"
-        },
-        "integrityMethod": {
-          "type": "string"
-        }
-      },
-      "required": ["sourceHash", "integrityMethod"],
-      "additionalProperties": false
+    "diagnosticReference": {
+      "$ref": "DiagnosticReference.schema.json"
     }
   },
-  "required": ["observationID", "observedAt", "sourceContext", "rawState"],
+  "required": [
+    "observedSystemStateID",
+    "documentReference",
+    "surfaceDifferences",
+    "diagnosticReference"
+  ],
   "additionalProperties": false
 }
 ```

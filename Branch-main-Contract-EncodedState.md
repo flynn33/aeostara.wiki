@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/EncodedState.schema.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -16,28 +16,29 @@
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "EncodedStateProjection",
-  "description": "Authoritative downstream state encoding projection built under the ASH Pattern System. Surface maps are projected into mappedSemanticState for ASH semantic handling.",
-  "x-ash-role": "authoritative-downstream-mapping",
-  "x-upstream-contract": "AshSemanticState.schema.json",
+  "title": "EncodedState",
+  "description": "Projection/evidence helper, not semantic authority.",
   "type": "object",
   "properties": {
-    "surfaceObserved": {
-      "type": "object",
-      "additionalProperties": true
-    },
-    "surfaceDesired": {
-      "type": "object",
-      "additionalProperties": true
-    },
-    "mappedSemanticState": {
-      "$ref": "AshSemanticState.schema.json"
-    },
-    "mappingEvidenceID": {
+    "encodedStateID": {
       "type": "string"
+    },
+    "encoding": {
+      "type": "string"
+    },
+    "ashState": {
+      "$ref": "AshState.schema.json"
+    },
+    "evidenceOnly": {
+      "type": "boolean"
     }
   },
-  "required": ["surfaceObserved", "surfaceDesired", "mappedSemanticState", "mappingEvidenceID"],
+  "required": [
+    "encodedStateID",
+    "encoding",
+    "ashState",
+    "evidenceOnly"
+  ],
   "additionalProperties": false
 }
 ```

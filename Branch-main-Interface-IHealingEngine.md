@@ -6,44 +6,22 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/interfaces/IHealingEngine.pseudo.md` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
 ## Source Content
 
-# IHealingEngine Interface
+# IHealingEngine
 
-Top-level downstream orchestration interface. Semantic authority is ASH; this interface exposes execution orchestration mechanics.
+## Purpose
 
-## Methods
+Coordinates observe, normalize, project, diagnose, plan, policy, backup, execute, verify, rollback, fallback, containment, safe halt, diagnostics, and audit.
 
-### evaluate(observationSource, intentSource) -> EvaluationResult
+## Contract Rules
 
-Runs observe/normalize/map/diagnose/classify/recoverability selection without applying mutation.
-
-**Returns:**
-- `diagnostic` (StateValidityDiagnostic)
-- `systemStateClass` (SystemStateClass)
-- `recoveryCategory` (RecoveryCategory)
-- `proposedRecoveryPlan` (RecoveryPlan)
-
-### heal(observationSource, intentSource, policySource, auditSink) -> HealResult
-
-Executes the full diagnosis-first flow with policy, backup, verification, rollback/fallback/containment/safe-halt handling.
-
-**Returns:**
-- `success` (boolean)
-- `terminal` (boolean)
-- `executedPlan` (RecoveryPlan)
-- `verification` (VerificationResult)
-- `fallbackDecision` (FallbackDecision, optional)
-- `containmentDecision` (ContainmentDecision, optional)
-- `safeHaltDecision` (SafeHaltDecision, optional)
-- `auditEvents` (list of AuditEvent)
-- `message` (string)
-
-### dryRunRecovery(observationSource, intentSource, policySource) -> DryRunResult
-
-Evaluates and plans recovery without mutating targets.
+- The interface is platform-neutral and specifies boundary behavior only.
+- Downstream platform repos provide native implementations.
+- All decisions, failures, blocked actions, and safety transitions must emit diagnostic references and audit events.
+- Implementations must consume the schemas in `specs/contracts/` without changing base semantics.

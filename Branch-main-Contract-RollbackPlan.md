@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/RollbackPlan.schema.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -17,34 +17,28 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "RollbackPlan",
-  "description": "Deterministic rollback plan used when execution verification fails or policy requires rollback.",
+  "description": "Rollback plan linked to backup and verification failure.",
   "type": "object",
   "properties": {
     "rollbackPlanID": {
       "type": "string"
     },
-    "recoveryPlanID": {
+    "backupRecordID": {
       "type": "string"
     },
-    "backupReference": {
+    "triggerVerificationResultID": {
       "type": "string"
     },
-    "restoreTargets": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      },
-      "minItems": 1
-    },
-    "rollbackReason": {
-      "type": "string"
-    },
-    "createdAt": {
-      "type": "string",
-      "format": "date-time"
+    "diagnosticReference": {
+      "$ref": "DiagnosticReference.schema.json"
     }
   },
-  "required": ["rollbackPlanID", "recoveryPlanID", "backupReference", "restoreTargets", "rollbackReason", "createdAt"],
+  "required": [
+    "rollbackPlanID",
+    "backupRecordID",
+    "triggerVerificationResultID",
+    "diagnosticReference"
+  ],
   "additionalProperties": false
 }
 ```

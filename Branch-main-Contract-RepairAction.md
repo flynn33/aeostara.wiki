@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/RepairAction.schema.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -16,29 +16,26 @@
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "RepairActionActuatorStep",
-  "description": "Authoritative downstream actuator mutation contract built under the ASH Pattern System. It realizes actuator steps selected by a RecoveryPlan.",
-  "x-ash-role": "authoritative-downstream-actuator-step",
-  "x-upstream-contract": "RecoveryPlan.schema.json",
+  "title": "RepairAction",
+  "description": "Actuator projection subordinate to RecoveryStep.",
   "type": "object",
   "properties": {
-    "recoveryStepID": {
+    "repairActionID": {
       "type": "string"
     },
-    "keyPath": {
-      "type": "string"
+    "recoveryStep": {
+      "$ref": "RecoveryStep.schema.json"
     },
-    "actionType": {
-      "type": "string",
-      "enum": ["Set", "Add", "Remove"]
-    },
-    "fromValue": {},
-    "toValue": {},
-    "rationale": {
-      "type": "string"
+    "actuatorParameters": {
+      "type": "object",
+      "additionalProperties": true
     }
   },
-  "required": ["recoveryStepID", "keyPath", "actionType", "rationale"],
+  "required": [
+    "repairActionID",
+    "recoveryStep",
+    "actuatorParameters"
+  ],
   "additionalProperties": false
 }
 ```

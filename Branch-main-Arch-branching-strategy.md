@@ -6,30 +6,27 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/branching_strategy.md` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
 ## Source Content
 
-# Branching Strategy
+# Branching Strategy - Base Repository
 
-## Branch Model
+Aeostara's base repository uses normal source-control branches for specification work. Platform implementation branches are not required for Aeostara base-design completion.
 
-| Branch | Purpose |
-|---|---|
-| `main` | Downstream conformance specs, contracts, algorithms, acceptance, CI checks |
-| `platform/windows` | Windows native realization |
-| `platform/macos` | macOS native realization |
-| `platform/ios` | iOS native realization |
+## Base Branch Expectations
 
-## Merge Direction
+The base repository must keep these artifacts valid on its main integration branch:
 
-`main -> platform/*`
+- ASH baseline reference and bindings.
+- Contract schemas and examples.
+- Conformance fixtures with expected outputs.
+- CI validators.
+- Downstream handoff templates.
 
-Platform branches do not define semantic authority back into `main`.
+## Platform Implementation Repositories
 
-## Conformance Rule
-
-All platform branches must satisfy acceptance targets and traceability obligations defined in `specs/acceptance/`.
+Windows, Mac, and iOS repositories manage their own implementation branches. They consume Aeostara by version pin and prove conformance with the downstream handoff templates.

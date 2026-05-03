@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/algorithms/fallback_selection.pseudo.md` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -15,37 +15,14 @@
 
 # Fallback Selection
 
-Selects fallback state deterministically from canonical fallback-policy registry.
-
-## select_fallback(diagnostic, fallback_registry) -> FallbackDecision
+Fallback is registry-driven and policy-constrained.
 
 ```text
-FUNCTION select_fallback(diagnostic, fallback_registry):
-  decision = FallbackDecision(required=TRUE)
-
-  IF fallback_registry is unavailable:
-    decision.selectionOutcome = ESCALATE_TO_CONTAINMENT
-    decision.reason = "fallback registry unavailable"
-    RETURN decision
-
-  candidates = fallback_registry.get_candidates_for(diagnostic)
-  candidates = sort_by_rank_then_policy_id(candidates)
-
-  IF candidates is empty:
-    decision.selectionOutcome = ESCALATE_TO_CONTAINMENT
-    decision.reason = "no fallback candidate"
-    RETURN decision
-
-  candidate = first_validated_candidate(candidates)
-  IF candidate is NONE:
-    decision.selectionOutcome = ESCALATE_TO_CONTAINMENT
-    decision.reason = "all candidates invalid"
-    RETURN decision
-
-  decision.policyID = candidate.policy_id
-  decision.candidateStateReference = candidate.state_reference
-  decision.selectionOutcome = SELECTED
-  decision.reason = "fallback candidate selected and validated"
-  RETURN decision
+FUNCTION select_fallback(registry, diagnostic, policy) -> FallbackDecision
+  candidates = registry.candidates ordered by registry priority
+  FOR candidate IN candidates:
+    IF policy allows candidate and candidate validates against ASH state semantics:
+      RETURN SELECTED with diagnosticReference
+  RETURN UNAVAILABLE with escalation diagnostic
 END FUNCTION
 ```

@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/wiki_automation.md` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -40,7 +40,7 @@ Periodic cross-branch refresh agent:
 
 - Workflow: `.github/workflows/wiki-maintenance-sweep.yml`
 - Trigger: daily schedule + manual dispatch
-- Scope: `main`, `platform/windows`, `platform/macos`, `platform/ios`
+- Scope: `main` base-design documentation. Platform implementation repositories maintain their own downstream wiki/API references.
 
 Responsibilities:
 

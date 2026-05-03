@@ -6,49 +6,13 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/algorithms/repair_planning.pseudo.md` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
 ## Source Content
 
-# Actuator Projection Planning
+# Repair Planning - Actuator Projection Only
 
-This is the authoritative downstream algorithm for projecting an ASH-aligned `RecoveryPlan` into deterministic Aeostara actuator mutations.
-
-It binds repair-action planning to ASH recoverability, policy-gate, backup, execution, and verification requirements.
-
-## to_actuator_mutations(recovery_plan, evidence) -> RepairPlanActuatorProjection
-
-```text
-FUNCTION to_actuator_mutations(recovery_plan, evidence):
-  REQUIRE recovery_plan.requiresPolicyGate IS TRUE
-  REQUIRE recovery_plan.requiresBackup IS TRUE
-
-  actions = []
-  FOR EACH step IN recovery_plan.actuatorSteps:
-    IF step.stepType == APPLY_ACTUATOR_MUTATION:
-      actions.append(RepairActionActuatorStep(
-        recoveryStepID = step.stepID,
-        keyPath = step.parameters.keyPath,
-        actionType = step.parameters.actionType,
-        fromValue = step.parameters.fromValue,
-        toValue = step.parameters.toValue,
-        rationale = step.description
-      ))
-
-  RETURN RepairPlanActuatorProjection(
-    planID = stable_projection_id(recovery_plan.recoveryPlanID, actions),
-    recoveryPlanID = recovery_plan.recoveryPlanID,
-    actions = actions,
-    timestamp = deterministic_plan_time(),
-    requiresBackup = recovery_plan.requiresBackup,
-    policyGateID = policy_gate_for(recovery_plan)
-  )
-END FUNCTION
-```
-
-## Authority Constraint
-
-Actuator projections are authoritative for downstream execution. If a projection conflicts with the ASH-aligned `RecoveryPlan`, the projection must be regenerated from the recovery plan.
+Repair planning is a subordinate projection from `RecoveryPlan` into adapter-specific actuator actions. It must not replace diagnosis-first recovery planning.

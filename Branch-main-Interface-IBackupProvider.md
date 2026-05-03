@@ -6,23 +6,22 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/interfaces/IBackupProvider.pseudo.md` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
 ## Source Content
 
-# IBackupProvider Interface
+# IBackupProvider
 
-Backup provider for deterministic pre-mutation capture and restoration.
+## Purpose
 
-## Methods
+Creates and restores backups described by BackupRecord and BackupResult.
 
-### createBackup(targetReference) -> backupReference
+## Contract Rules
 
-Create a deterministic backup before mutation-capable recovery steps.
-
-### restoreBackup(backupReference, restoreTargets) -> Boolean
-
-Restore one or more execution targets from the specified backup reference.
+- The interface is platform-neutral and specifies boundary behavior only.
+- Downstream platform repos provide native implementations.
+- All decisions, failures, blocked actions, and safety transitions must emit diagnostic references and audit events.
+- Implementations must consume the schemas in `specs/contracts/` without changing base semantics.

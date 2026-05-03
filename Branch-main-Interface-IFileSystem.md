@@ -6,35 +6,22 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/interfaces/IFileSystem.pseudo.md` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
 ## Source Content
 
-# IFileSystem Interface
+# IFileSystem
 
-Abstract filesystem operations used by adapters, backup, verification, and audit mechanics.
+## Purpose
 
-## Methods
+Abstracts platform file mechanics without defining platform-specific source code.
 
-### readFile(path) -> string
+## Contract Rules
 
-Read file content.
-
-### writeFile(path, content)
-
-Write file content.
-
-### fileExists(path) -> Boolean
-
-Check file presence.
-
-### copyFile(fromPath, toPath) -> Boolean
-
-Copy file content.
-
-### appendFile(path, content)
-
-Append content to file.
+- The interface is platform-neutral and specifies boundary behavior only.
+- Downstream platform repos provide native implementations.
+- All decisions, failures, blocked actions, and safety transitions must emit diagnostic references and audit events.
+- Implementations must consume the schemas in `specs/contracts/` without changing base semantics.

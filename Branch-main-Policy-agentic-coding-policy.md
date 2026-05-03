@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `agentic-coding-policy.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 

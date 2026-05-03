@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/DesiredSystemIntent.schema.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -17,31 +17,28 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "DesiredSystemIntent",
-  "description": "Declared desired intent used for ASH-aligned semantic evaluation and policy-constrained recovery.",
+  "description": "Platform-neutral desired system intent.",
   "type": "object",
   "properties": {
-    "intentID": {
+    "desiredSystemIntentID": {
       "type": "string"
     },
-    "declaredAt": {
-      "type": "string",
-      "format": "date-time"
+    "documentReference": {
+      "$ref": "JsonDocumentReference.schema.json"
     },
-    "intentSource": {
-      "type": "string"
+    "partialIntent": {
+      "type": "boolean"
     },
-    "intentState": {
-      "type": "object",
-      "additionalProperties": true
-    },
-    "constraints": {
-      "type": "array",
-      "items": {
-        "type": "string"
-      }
+    "diagnosticReference": {
+      "$ref": "DiagnosticReference.schema.json"
     }
   },
-  "required": ["intentID", "declaredAt", "intentSource", "intentState"],
+  "required": [
+    "desiredSystemIntentID",
+    "documentReference",
+    "partialIntent",
+    "diagnosticReference"
+  ],
   "additionalProperties": false
 }
 ```

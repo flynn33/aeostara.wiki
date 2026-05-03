@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/RepairPlan.schema.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -16,36 +16,29 @@
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "RepairPlanActuatorProjection",
-  "description": "Authoritative downstream actuator projection of a RecoveryPlan into deterministic repair mutations built under the ASH Pattern System.",
-  "x-ash-role": "authoritative-downstream-actuator-plan",
-  "x-upstream-contract": "RecoveryPlan.schema.json",
+  "title": "RepairPlan",
+  "description": "Actuator projection subordinate to RecoveryPlan.",
   "type": "object",
   "properties": {
-    "planID": {
+    "repairPlanID": {
       "type": "string"
     },
-    "recoveryPlanID": {
-      "type": "string"
+    "recoveryPlan": {
+      "$ref": "RecoveryPlan.schema.json"
     },
-    "actions": {
+    "repairActions": {
       "type": "array",
       "items": {
         "$ref": "RepairAction.schema.json"
-      }
-    },
-    "timestamp": {
-      "type": "string",
-      "format": "date-time"
-    },
-    "requiresBackup": {
-      "type": "boolean"
-    },
-    "policyGateID": {
-      "type": "string"
+      },
+      "minItems": 0
     }
   },
-  "required": ["planID", "recoveryPlanID", "actions", "timestamp", "requiresBackup", "policyGateID"],
+  "required": [
+    "repairPlanID",
+    "recoveryPlan",
+    "repairActions"
+  ],
   "additionalProperties": false
 }
 ```

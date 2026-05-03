@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/DriftEvent.schema.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -16,35 +16,33 @@
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "DriftEventEvidence",
-  "description": "Authoritative downstream surface-difference evidence contract built under the ASH Pattern System. Drift events feed the ASH-aligned diagnostic pipeline and actuator planning.",
-  "x-ash-role": "authoritative-downstream-diagnostic-evidence",
-  "x-upstream-contract": "StateValidityDiagnostic.schema.json",
+  "title": "DriftEvent",
+  "description": "Surface-difference evidence only.",
   "type": "object",
   "properties": {
-    "evidenceID": {
+    "driftEventID": {
       "type": "string"
     },
-    "keyPath": {
-      "type": "string"
-    },
-    "type": {
-      "type": "string",
-      "enum": ["ValueChanged", "KeyAdded", "KeyRemoved"]
-    },
-    "observedValue": {},
-    "desiredValue": {},
-    "description": {
-      "type": "string"
-    },
-    "diagnosticReferences": {
+    "surfaceDifferences": {
       "type": "array",
       "items": {
-        "type": "string"
-      }
+        "$ref": "SurfaceDifference.schema.json"
+      },
+      "minItems": 1
+    },
+    "evidenceOnly": {
+      "type": "boolean"
+    },
+    "diagnosticReference": {
+      "$ref": "DiagnosticReference.schema.json"
     }
   },
-  "required": ["evidenceID", "keyPath", "type", "description"],
+  "required": [
+    "driftEventID",
+    "surfaceDifferences",
+    "evidenceOnly",
+    "diagnosticReference"
+  ],
   "additionalProperties": false
 }
 ```

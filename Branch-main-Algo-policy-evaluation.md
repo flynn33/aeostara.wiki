@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/algorithms/policy_evaluation.pseudo.md` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -15,25 +15,4 @@
 
 # Policy Evaluation
 
-Evaluates whether a recovery plan is allowed to execute, given policy constraints and diagnostics.
-
-## evaluate_policy(recovery_plan, policy_bundle, diagnostic) -> PolicyDecision
-
-```text
-FUNCTION evaluate_policy(recovery_plan, policy_bundle, diagnostic):
-  violations = []
-
-  FOR EACH rule IN policy_bundle.rules:
-    IF rule_applies(rule, recovery_plan, diagnostic) AND NOT rule_allows(rule):
-      violations.append(rule.id)
-
-  IF violations is empty:
-    RETURN PolicyDecision(allowed=TRUE, reason="")
-
-  RETURN PolicyDecision(
-    allowed=FALSE,
-    reason="Policy blocked execution",
-    violations=violations
-  )
-END FUNCTION
-```
+Use `policy_gate_lifecycle.pseudo.md` as normative. Policy evaluation returns `PolicyDecision` and never allows mutation before an `ALLOW` decision is recorded with diagnostics and audit.

@@ -6,23 +6,22 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/interfaces/IAuditSink.pseudo.md` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
 ## Source Content
 
-# IAuditSink Interface
+# IAuditSink
 
-Append-only audit sink for diagnosis/recovery/escalation lifecycle records.
+## Purpose
 
-## Methods
+Persists ordered AuditEvent and AuditChain records linked to diagnostics.
 
-### record(event)
+## Contract Rules
 
-Persist a single `AuditEvent`.
-
-### getEvents(chainRootReference) -> List[AuditEvent]
-
-Return audit events linked to a specific diagnostic chain root.
+- The interface is platform-neutral and specifies boundary behavior only.
+- Downstream platform repos provide native implementations.
+- All decisions, failures, blocked actions, and safety transitions must emit diagnostic references and audit events.
+- Implementations must consume the schemas in `specs/contracts/` without changing base semantics.

@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/ObservedState.schema.json` |
-| Commit | `194c181637a9` |
-| Synced (UTC) | 2026-05-03T12:20:35Z |
+| Commit | `12b5efbfe557` |
+| Synced (UTC) | 2026-05-03T14:42:41Z |
 
 ---
 
@@ -16,44 +16,25 @@
 ```json
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "ObservedStateAdapter",
-  "description": "Authoritative downstream observation adapter contract built under the ASH Pattern System. It captures file/config observation mechanics and projects into ObservedSystemState before ASH semantic evaluation.",
-  "x-ash-role": "authoritative-downstream-observation",
-  "x-upstream-contract": "ObservedSystemState.schema.json",
+  "title": "ObservedState",
+  "description": "Legacy observed-state helper demoted to evidence.",
   "type": "object",
   "properties": {
-    "sourceFile": {
+    "observedStateID": {
       "type": "string"
     },
-    "data": {
-      "type": "object",
-      "additionalProperties": true
+    "observedSystemState": {
+      "$ref": "ObservedSystemState.schema.json"
     },
-    "timestamp": {
-      "type": "string",
-      "format": "date-time"
-    },
-    "ashProjection": {
-      "type": "object",
-      "properties": {
-        "observationID": {
-          "type": "string"
-        },
-        "targetRealm": {
-          "type": "string"
-        },
-        "adapterID": {
-          "type": "string"
-        },
-        "sourceHash": {
-          "type": "string"
-        }
-      },
-      "required": ["observationID", "targetRealm", "adapterID"],
-      "additionalProperties": false
+    "evidenceOnly": {
+      "type": "boolean"
     }
   },
-  "required": ["sourceFile", "data", "timestamp", "ashProjection"],
+  "required": [
+    "observedStateID",
+    "observedSystemState",
+    "evidenceOnly"
+  ],
   "additionalProperties": false
 }
 ```
