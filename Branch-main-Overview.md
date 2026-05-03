@@ -7,8 +7,8 @@
 | Property | Value |
 |---|---|
 | Branch | `main` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 | Profile | Downstream conformance/specification authority branch |
 
 ## Branch Map
@@ -24,10 +24,10 @@ flowchart LR
 | Area | Count |
 |---|---:|
 | Core Docs | 4 |
-| Architecture Docs | 12 |
-| Algorithms | 20 |
+| Architecture Docs | 11 |
+| Algorithms | 18 |
 | Interfaces | 5 |
-| Contracts | 21 |
+| Contracts | 14 |
 | Acceptance Docs | 7 |
 
 ## Core
@@ -51,7 +51,6 @@ flowchart LR
 - [Future Repo Split Plan](Branch-main-Arch-future-repo-split-plan)
 - [Native Target Architecture](Branch-main-Arch-native-target-architecture)
 - [Product Boundaries](Branch-main-Arch-product-boundaries)
-- [Repo Branch Drift Matrix](Branch-main-Arch-repo-branch-drift-matrix)
 - [Repo Role And Scope](Branch-main-Arch-repo-role-and-scope)
 - [Roadmap Separation](Branch-main-Arch-roadmap-separation)
 - [Wiki Automation](Branch-main-Arch-wiki-automation)
@@ -63,7 +62,6 @@ flowchart LR
 - [Algorithm: Audit](Branch-main-Algo-audit)
 - [Algorithm: Backup](Branch-main-Algo-backup)
 - [Algorithm: Containment Mode](Branch-main-Algo-containment-mode)
-- [Algorithm: Drift Analysis](Branch-main-Algo-drift-analysis)
 - [Algorithm: Execution And Verification](Branch-main-Algo-execution-and-verification)
 - [Algorithm: Fallback Selection](Branch-main-Algo-fallback-selection)
 - [Algorithm: Healing Flow](Branch-main-Algo-healing-flow)
@@ -71,7 +69,6 @@ flowchart LR
 - [Algorithm: Policy Evaluation](Branch-main-Algo-policy-evaluation)
 - [Algorithm: Recovery Category Selection](Branch-main-Algo-recovery-category-selection)
 - [Algorithm: Recovery Plan Generation](Branch-main-Algo-recovery-plan-generation)
-- [Algorithm: Repair Planning](Branch-main-Algo-repair-planning)
 - [Algorithm: Rollback](Branch-main-Algo-rollback)
 - [Algorithm: Safe Halt Semantics](Branch-main-Algo-safe-halt-semantics)
 - [Algorithm: State Classification](Branch-main-Algo-state-classification)
@@ -86,19 +83,12 @@ flowchart LR
 - [Contract: Ashsemanticstate](Branch-main-Contract-AshSemanticState)
 - [Contract: Auditevent](Branch-main-Contract-AuditEvent)
 - [Contract: Containmentdecision](Branch-main-Contract-ContainmentDecision)
-- [Contract: Desiredstate](Branch-main-Contract-DesiredState)
 - [Contract: Desiredsystemintent](Branch-main-Contract-DesiredSystemIntent)
-- [Contract: Driftevent](Branch-main-Contract-DriftEvent)
-- [Contract: Encodedstate](Branch-main-Contract-EncodedState)
 - [Contract: Fallbackdecision](Branch-main-Contract-FallbackDecision)
-- [Contract: Invariant](Branch-main-Contract-Invariant)
 - [Contract: Modulemanifest](Branch-main-Contract-ModuleManifest)
-- [Contract: Observedstate](Branch-main-Contract-ObservedState)
 - [Contract: Observedsystemstate](Branch-main-Contract-ObservedSystemState)
 - [Contract: Recoverycategory](Branch-main-Contract-RecoveryCategory)
 - [Contract: Recoveryplan](Branch-main-Contract-RecoveryPlan)
-- [Contract: Repairaction](Branch-main-Contract-RepairAction)
-- [Contract: Repairplan](Branch-main-Contract-RepairPlan)
 - [Contract: Rollbackplan](Branch-main-Contract-RollbackPlan)
 - [Contract: Safehaltdecision](Branch-main-Contract-SafeHaltDecision)
 - [Contract: Statevaliditydiagnostic](Branch-main-Contract-StateValidityDiagnostic)

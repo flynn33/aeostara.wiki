@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/AuditEvent.schema.json` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 
 ---
 

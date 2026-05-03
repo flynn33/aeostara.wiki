@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/roadmap_separation.md` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 
 ---
 
@@ -24,12 +24,12 @@ Scope:
 - Reset architecture authority language
 - Replace drift-first contracts/algorithms with ASH-aligned artifacts
 - Rebuild acceptance and traceability around ASH conformance
-- Update CI gates to prevent regression to legacy authority
+- Update CI gates to prevent regression to removed drift/diff authority
 
 Exit criteria:
 
 - ASH is explicit upstream semantic authority
-- Legacy drift-first artifacts are non-authoritative
+- Superseded drift-first artifacts are absent
 - Conformance artifacts and CI checks are in place
 
 ## Track B: Platform Realization and Release Verification

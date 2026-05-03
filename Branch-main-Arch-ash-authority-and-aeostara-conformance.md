@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/ash_authority_and_aeostara_conformance.md` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 
 ---
 
@@ -86,9 +86,9 @@ Aeostara must maintain deterministic algorithms for:
 
 - Generic drift map as semantic authority
 - Diff-to-CRUD planning as top-level recovery model
-- Legacy invariant engine as substitute for ASH validity/admissibility
+- Rule-expression engine as substitute for ASH validity/admissibility
 - Semantic claims that position ASH as a subsystem of Aeostara
 
 ## Acceptance Requirement
 
-Conformance is complete only when acceptance artifacts demonstrate that Aeostara remains coherent if drift-first language is removed.
+Conformance is complete only when acceptance artifacts demonstrate ASH authority, downstream execution boundaries, and absence of drift/diff semantic authority.

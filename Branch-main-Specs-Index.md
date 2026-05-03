@@ -5,9 +5,9 @@
 | Field | Value |
 |---|---|
 | Branch | `main` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
-| Total Spec Files | 65 |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
+| Total Spec Files | 55 |
 
 ---
 
@@ -25,7 +25,6 @@
 - `specs/algorithms/audit.pseudo.md`
 - `specs/algorithms/backup.pseudo.md`
 - `specs/algorithms/containment_mode.pseudo.md`
-- `specs/algorithms/drift_analysis.pseudo.md`
 - `specs/algorithms/execution_and_verification.pseudo.md`
 - `specs/algorithms/fallback_selection.pseudo.md`
 - `specs/algorithms/healing_flow.pseudo.md`
@@ -33,7 +32,6 @@
 - `specs/algorithms/policy_evaluation.pseudo.md`
 - `specs/algorithms/recovery_category_selection.pseudo.md`
 - `specs/algorithms/recovery_plan_generation.pseudo.md`
-- `specs/algorithms/repair_planning.pseudo.md`
 - `specs/algorithms/rollback.pseudo.md`
 - `specs/algorithms/safe_halt_semantics.pseudo.md`
 - `specs/algorithms/state_classification.pseudo.md`
@@ -48,26 +46,18 @@
 - `specs/architecture/future_repo_split_plan.md`
 - `specs/architecture/native_target_architecture.md`
 - `specs/architecture/product_boundaries.md`
-- `specs/architecture/repo_branch_drift_matrix.md`
 - `specs/architecture/repo_role_and_scope.md`
 - `specs/architecture/roadmap_separation.md`
 - `specs/architecture/wiki_automation.md`
 - `specs/contracts/AshSemanticState.schema.json`
 - `specs/contracts/AuditEvent.schema.json`
 - `specs/contracts/ContainmentDecision.schema.json`
-- `specs/contracts/DesiredState.schema.json`
 - `specs/contracts/DesiredSystemIntent.schema.json`
-- `specs/contracts/DriftEvent.schema.json`
-- `specs/contracts/EncodedState.schema.json`
 - `specs/contracts/FallbackDecision.schema.json`
-- `specs/contracts/Invariant.schema.json`
 - `specs/contracts/ModuleManifest.schema.json`
-- `specs/contracts/ObservedState.schema.json`
 - `specs/contracts/ObservedSystemState.schema.json`
 - `specs/contracts/RecoveryCategory.schema.json`
 - `specs/contracts/RecoveryPlan.schema.json`
-- `specs/contracts/RepairAction.schema.json`
-- `specs/contracts/RepairPlan.schema.json`
 - `specs/contracts/RollbackPlan.schema.json`
 - `specs/contracts/SafeHaltDecision.schema.json`
 - `specs/contracts/StateValidityDiagnostic.schema.json`

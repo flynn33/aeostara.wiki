@@ -6,18 +6,18 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/algorithms/PLANNED_AGNOSTIC_CORE_FILE_INDEX.md` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 
 ---
 
 ## Source Content
 
-# Planned Algorithm Index (Post-Remediation)
+# Algorithm Index
 
 This index records the active downstream ASH-aligned algorithm surface in Aeostara.
 
-## Active authoritative algorithms
+## Active Authoritative Algorithms
 
 - `state_normalization.pseudo.md`
 - `state_to_ash_mapping.pseudo.md`
@@ -31,7 +31,7 @@ This index records the active downstream ASH-aligned algorithm surface in Aeosta
 - `execution_and_verification.pseudo.md`
 - `healing_flow.pseudo.md`
 
-## Subordinate helper algorithms
+## Execution Helper Algorithms
 
 - `json_path.pseudo.md`
 - `backup.pseudo.md`
@@ -39,10 +39,3 @@ This index records the active downstream ASH-aligned algorithm surface in Aeosta
 - `verification.pseudo.md`
 - `audit.pseudo.md`
 - `policy_evaluation.pseudo.md`
-
-## Legacy helper-only files
-
-- `drift_analysis.pseudo.md`
-- `repair_planning.pseudo.md`
-
-Legacy helper files are non-authoritative and must not drive semantic decisions.

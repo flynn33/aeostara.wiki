@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `agentic-coding-policy.json` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 
 ---
 
@@ -58,8 +58,8 @@
     },
     {
       "id": "R007",
-      "name": "Legacy Contract Demotion",
-      "description": "Legacy drift-first contracts must remain marked non-authoritative when retained for helper/historical compatibility.",
+      "name": "Deprecated Artifact Exclusion",
+      "description": "Superseded drift/diff contracts, helper algorithms, and config fixtures must not be retained in active repository artifacts.",
       "severity": "error"
     },
     {
@@ -82,7 +82,7 @@
     "repo_does_not_contain": [
       "Upstream ASH semantic modifications",
       "Platform-specific release build ownership",
-      "Any artifact claiming legacy diff-first semantics are authoritative"
+      "Any artifact restoring diff-first semantics as authority"
     ]
   }
 }

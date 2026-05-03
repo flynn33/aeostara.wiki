@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/acceptance/remediation_acceptance_targets.md` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 
 ---
 
@@ -15,7 +15,7 @@
 
 # Remediation Acceptance Targets
 
-These targets validate that the remediation replaced legacy semantic authority with downstream ASH conformance.
+These targets validate that the remediation replaced prior semantic authority with downstream ASH conformance.
 
 ## Required Scenarios
 

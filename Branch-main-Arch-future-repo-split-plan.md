@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/future_repo_split_plan.md` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 
 ---
 
@@ -37,5 +37,5 @@ The split must preserve the authority hierarchy:
 ## Pre-Split Requirements
 
 1. Conformance artifacts and traceability matrix finalized.
-2. CI checks detect legacy-authority regressions.
+2. CI checks detect reintroduction of removed drift/diff authority.
 3. Platform repos consume conformance artifacts without local semantic forks.

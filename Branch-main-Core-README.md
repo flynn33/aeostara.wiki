@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `README.md` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:24Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 
 ---
 
@@ -39,6 +39,8 @@ See [REMEDIATION_STATUS.md](REMEDIATION_STATUS.md) and [ASH Authority and Aeosta
 | Branch Profiles | `branch_profiles/` | Branch-specific alignment contracts for main/windows/macos/ios |
 | Fixtures | `fixtures/` | Deterministic input scenarios for acceptance references |
 | CI | `ci/` | Conformance, schema, acceptance, and branch alignment validation |
+
+The repository now retains only current ASH-conformance artifacts and acceptance fixtures. Superseded transition contracts, configuration fixtures, and diff/repair helper files have been removed from the active tree.
 
 ## Required Decision Path
 

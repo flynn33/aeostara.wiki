@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/repo_role_and_scope.md` |
-| Commit | `8ea5fdb8c6d9` |
-| Synced (UTC) | 2026-05-03T05:32:25Z |
+| Commit | `fb67d362b38d` |
+| Synced (UTC) | 2026-05-03T11:56:06Z |
 
 ---
 
@@ -37,4 +37,4 @@ Aeostara is a downstream conformance and execution-spec repository for ASH-based
 - Deterministic
 - Traceable to ASH sources
 - Modular and execution-oriented
-- Explicit about legacy vs current authority artifacts
+- Limited to current authority and execution artifacts
