@@ -1,39 +1,38 @@
 # Branch and Platform Status
 
-[Home](Home)
+[Home](Home) | [Downstream Handoff Guide](Downstream-Handoff-Guide) | [Repository Overview](Repository-Overview)
 
-## Main Branch
+Aeostara is the base-design authority. Platform repositories are downstream consumers.
 
-`main` is the active downstream ASH conformance branch.
+## Status Model
 
-| Field | Value |
-|---|---|
-| Current documented commit | `fb67d36` |
-| Role | Conformance/specification authority branch |
-| Build ownership | Out of scope |
-| Semantic authority | ASH upstream |
+```mermaid
+flowchart TB
+  Main["main branch<br/>base design"] --> Complete["Base conformance gates"]
+  Complete --> Handoff["Downstream handoff package"]
+  Handoff --> Win["Windows repo status"]
+  Handoff --> Mac["Mac repo status"]
+  Handoff --> Ios["iOS repo status"]
+```
 
-## Platform Branches
+## Current Base Status
 
-Platform branches are native realization branches. They must consume the conformance surface from `main` and must not define independent semantic truth.
+| Area | Status | Evidence |
+|---|---|---|
+| Base role | Complete | [Repository Role Contract](Branch-main-Arch-repository-role-contract) |
+| ASH baseline | Complete | [ASH Baseline Reference](Branch-main-Core-README) and [ASH Conformance](ASH-Conformance) |
+| Contracts | Complete | 59 schemas and examples |
+| Fixtures | Complete | 10 conformance fixture files |
+| CI | Complete | `conformance_runner.py` |
+| Handoff | Complete | [Downstream Handoff Guide](Downstream-Handoff-Guide) |
+| Platform source in base repo | Not present | Base repo remains platform-agnostic |
 
-| Branch | Profile |
-|---|---|
-| `platform/windows` | Windows native realization profile |
-| `platform/macos` | macOS native realization profile |
-| `platform/ios` | iOS native realization profile |
+## Platform Tracking Template
 
-## Branch Profiles
+| Downstream repo | Aeostara version pin | Adapters mapped | Fixtures passed | Deviations logged | Judgment |
+|---|---|---:|---:|---:|---|
+| Windows | TBD in downstream repo | TBD | TBD | TBD | TBD |
+| Mac | TBD in downstream repo | TBD | TBD | TBD | TBD |
+| iOS | TBD in downstream repo | TBD | TBD | TBD | TBD |
 
-Profiles live in `branch_profiles/`:
-
-- `main.profile.json`
-- `platform_windows.profile.json`
-- `platform_macos.profile.json`
-- `platform_ios.profile.json`
-
-The main profile now requires 21 active contract schemas.
-
-## Platform Readiness
-
-Platform readiness is not equivalent to ASH conformance. ASH conformance evidence is defined by acceptance targets, traceability, schema validation, and branch alignment checks.
+Platform status is intentionally tracked downstream. The base repo provides requirements, templates, and conformance fixtures.

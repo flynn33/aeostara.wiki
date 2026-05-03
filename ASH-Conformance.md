@@ -1,38 +1,65 @@
 # ASH Conformance
 
-[Home](Home)
+[Home](Home) | [Repository Overview](Repository-Overview) | [Acceptance and CI](Acceptance-and-CI)
 
-## Core Rule
+Aeostara treats ASH as fixed upstream semantic authority. Aeostara binds ASH into the JSON configuration healing base design and does not redefine ASH semantics.
 
-ASH is the immutable upstream semantic authority. Aeostara consumes ASH semantics and adapts product execution mechanics to them.
+## ASH Binding Surface
 
-## Required Flow
+```mermaid
+flowchart TB
+  ASH["ASH baseline"] --> State["F2^9 state space"]
+  ASH --> Codeword["16-codeword set"]
+  ASH --> Transform["XOR transformation"]
+  ASH --> Admit["Admissibility"]
+  ASH --> Diag["Diagnostics"]
+  ASH --> Class["Classification"]
+  ASH --> Recover["Recoverability"]
+  ASH --> Fallback["Fallback registry"]
+  ASH --> Halt["Containment + safe halt"]
+  ASH --> Modules["Realm / transition / topology / axiom / generation"]
+  State --> Aeostara["Aeostara binding docs"]
+  Codeword --> Aeostara
+  Transform --> Aeostara
+  Admit --> Aeostara
+  Diag --> Aeostara
+  Class --> Aeostara
+  Recover --> Aeostara
+  Fallback --> Aeostara
+  Halt --> Aeostara
+  Modules --> Aeostara
+```
 
-`observe -> normalize -> map to ASH-aligned semantic state -> diagnose -> classify -> determine recoverability -> generate recovery plan -> gate -> backup -> execute -> verify -> rollback / fallback / containment / safe-halt`
+## Five Conformance Categories
 
-## Conformance Targets
+| Category | What it proves | Wiki path |
+|---|---|---|
+| Algebraic/State | Full 9-bit states, codewords, admissibility | [Ash State Space Binding](Branch-main-Specs-Index) |
+| Recovery/Fallback/Containment | Deterministic recovery and terminal safe halt | [Recovery Binding](Branch-main-Specs-Index) |
+| Diagnostics | Rule IDs, diagnostic envelopes, chain integrity | [Diagnostic Chain Conformance](Branch-main-Acceptance-diagnostic-chain-conformance) |
+| Generation/Materialization Boundary | Planning is side-effect-free and emission invents no semantics | [Generation Materialization Boundary](Branch-main-Algo-generation-materialization-boundary) |
+| Contract/Module | Realm, transitions, topology, contracts, modules | [Contract and Schema Atlas](Contract-and-Schema-Atlas) |
 
-Aeostara is conformant when:
+## Binding Evidence
 
-1. ASH authority posture is explicit in repository architecture docs.
-2. Diagnosis-first semantic flow is documented and authoritative.
-3. State classification uses ASH-aligned classes.
-4. Recoverability mapping is deterministic.
-5. Recovery planning is recoverability-driven.
-6. Fallback decisions are registry-driven.
-7. Containment and safe-halt behavior are explicit.
-8. Diagnostic artifacts are schema/taxonomy compatible.
-9. Observation, intent, encoding, evidence, actuator, repair, policy, and fixture artifacts are current ASH-built downstream specifications.
-10. CI gates reject missing conformance artifacts and semantic-authority regressions.
-
-## Acceptance Scenarios
-
-| Scenario | Expected result |
+| ASH area | Aeostara evidence |
 |---|---|
-| Semantically stable despite superficial drift | `STABLE`, `NO_ACTION` |
-| Semantically unstable despite minimal/no superficial drift | `UNSTABLE` or `CORRECTABLE`, recovery selected |
-| Correction blocked | fallback selected |
-| Fallback unavailable | containment entered |
-| Containment breach | safe halt entered |
-| Verification failure | rollback and/or escalation |
-| Policy gate block | mutation blocked before execution |
+| State space | `specs/ash_baseline/ash_state_space_binding.md`, `AshState.schema.json` |
+| Codeword set | `canonical_codeword_set_binding.md`, `CanonicalCodewordSet.schema.json`, `ash_codeword_vectors.json` |
+| Transformation | `codeword_transformation_binding.md`, `CodewordTransformation.schema.json` |
+| Admissibility | `state_admissibility_binding.md`, `AdmissibilityResult.schema.json` |
+| Diagnostics | `state_validity_diagnostic_binding.md`, `DiagnosticEnvelope.schema.json`, `DiagnosticChain.schema.json` |
+| Recoverability | `recoverability_binding.md`, `RecoveryCategory.schema.json`, `RecoveryPlan.schema.json` |
+| Safety | `containment_safe_halt_binding.md`, `ContainmentDecision.schema.json`, `SafeHaltDecision.schema.json` |
+| Materialization | `generation_materialization_boundary.md`, `GenerationPlan.schema.json`, `ArtifactEmissionPlan.schema.json` |
+
+## Verification Flow
+
+```mermaid
+flowchart LR
+  Binding["ASH binding docs"] --> Invariants["Invariant coverage map"]
+  Invariants --> Fixtures["Conformance vectors"]
+  Fixtures --> Schemas["Required schema outputs"]
+  Schemas --> CI["ash_invariant_checker.py + fixture_validator.py"]
+  CI --> Judgment["Conformance judgment"]
+```

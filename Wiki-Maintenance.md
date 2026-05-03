@@ -1,27 +1,35 @@
 # Wiki Maintenance
 
-[Home](Home)
+[Home](Home) | [Branch main Overview](Branch-main-Overview)
 
-## Maintenance Policy
+Wiki pages are refreshed from repository source files and the wiki branch. The current style is visual-first: diagrams, tables, lifecycle maps, and direct artifact links.
 
-This wiki is a current-state guide. It should summarize the repository state instead of mirroring every source file.
+## Refresh Flow
 
-## Update Triggers
+```mermaid
+flowchart LR
+  Repo["Aeostara repo"] --> Generator["generate_wiki_pages.py"]
+  Generator --> Wiki["Wiki working tree"]
+  Wiki --> Review["Preview / diff"]
+  Review --> Push["Push wiki commit"]
+```
 
-Update the wiki when any of these change:
+## Page Families
 
-- Authority or conformance posture
-- Contract set
-- Algorithm set
-- Acceptance scenarios
-- Branch profile requirements
-- CI validation behavior
-- Platform status language
+| Family | How it is maintained |
+|---|---|
+| Home and branch overview | Generated from repository state |
+| Contract pages | Generated from `specs/contracts/*.schema.json` |
+| Algorithm pages | Generated from `specs/algorithms/*.md` |
+| Architecture pages | Generated from `specs/architecture/*.md` |
+| Acceptance pages | Generated from `specs/acceptance/*.md` |
+| Top-level guide pages | Curated in the wiki for visual navigation |
+| Sidebar | Curated in the wiki for quick movement |
 
-## Cleanup Rule
+## Quality Checklist
 
-Keep pages aligned to the current ASH-built artifact surface. Do not document alternate semantic authority.
-
-## Commit Rule
-
-Use a plain commit message with no attribution footer and no attribution marker in page content.
+- Every generated page has a visual context diagram.
+- Every generated page has a reading checklist.
+- Top-level pages show workflows, state machines, and artifact maps.
+- Links point to wiki page names rather than raw files where possible.
+- Maintenance wording does not attribute content to a model or external writer.

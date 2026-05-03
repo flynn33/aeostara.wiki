@@ -1,76 +1,158 @@
 # Artifact Index
 
-[Home](Home)
+[Home](Home) | [Branch main Overview](Branch-main-Overview) | [Contract and Schema Atlas](Contract-and-Schema-Atlas)
 
-## Active Contracts
+This index groups the generated wiki pages by artifact family.
 
-- `AshSemanticState.schema.json`
-- `AuditEvent.schema.json`
-- `ContainmentDecision.schema.json`
-- `DesiredState.schema.json`
-- `DesiredSystemIntent.schema.json`
-- `DriftEvent.schema.json`
-- `EncodedState.schema.json`
-- `FallbackDecision.schema.json`
-- `Invariant.schema.json`
-- `ModuleManifest.schema.json`
-- `ObservedState.schema.json`
-- `ObservedSystemState.schema.json`
-- `RecoveryCategory.schema.json`
-- `RecoveryPlan.schema.json`
-- `RepairAction.schema.json`
-- `RepairPlan.schema.json`
-- `RollbackPlan.schema.json`
-- `SafeHaltDecision.schema.json`
-- `StateValidityDiagnostic.schema.json`
-- `SystemStateClass.schema.json`
-- `VerificationResult.schema.json`
+## Visual Artifact Map
 
-## Active Algorithms
+```mermaid
+flowchart TB
+  Root["Aeostara artifacts"] --> Contracts["59 contract pages"]
+  Root --> Algorithms["45 algorithm pages"]
+  Root --> Interfaces["12 interface pages"]
+  Root --> Acceptance["13 acceptance pages"]
+  Root --> Architecture["Architecture pages"]
+  Root --> Core["Core docs"]
+```
 
-- `ash_diagnostic_evaluation.pseudo.md`
-- `audit.pseudo.md`
-- `backup.pseudo.md`
-- `containment_mode.pseudo.md`
-- `drift_analysis.pseudo.md`
-- `execution_and_verification.pseudo.md`
-- `fallback_selection.pseudo.md`
-- `healing_flow.pseudo.md`
-- `json_path.pseudo.md`
-- `policy_evaluation.pseudo.md`
-- `recovery_category_selection.pseudo.md`
-- `recovery_plan_generation.pseudo.md`
-- `repair_planning.pseudo.md`
-- `rollback.pseudo.md`
-- `safe_halt_semantics.pseudo.md`
-- `state_classification.pseudo.md`
-- `state_normalization.pseudo.md`
-- `state_to_ash_mapping.pseudo.md`
-- `verification.pseudo.md`
+## Contracts
 
-## Acceptance Documents
+- [Contract AdmissibilityResult](Branch-main-Contract-AdmissibilityResult)
+- [Contract ArtifactEmissionPlan](Branch-main-Contract-ArtifactEmissionPlan)
+- [Contract AshSemanticState](Branch-main-Contract-AshSemanticState)
+- [Contract AshState](Branch-main-Contract-AshState)
+- [Contract AuditChain](Branch-main-Contract-AuditChain)
+- [Contract AuditEvent](Branch-main-Contract-AuditEvent)
+- [Contract AxiomDiagnostic](Branch-main-Contract-AxiomDiagnostic)
+- [Contract BackupRecord](Branch-main-Contract-BackupRecord)
+- [Contract BackupResult](Branch-main-Contract-BackupResult)
+- [Contract CanonicalCodewordSet](Branch-main-Contract-CanonicalCodewordSet)
+- [Contract CodewordTransformation](Branch-main-Contract-CodewordTransformation)
+- [Contract ContainmentDecision](Branch-main-Contract-ContainmentDecision)
+- [Contract DesiredState](Branch-main-Contract-DesiredState)
+- [Contract DesiredSystemIntent](Branch-main-Contract-DesiredSystemIntent)
+- [Contract DiagnosticChain](Branch-main-Contract-DiagnosticChain)
+- [Contract DiagnosticEnvelope](Branch-main-Contract-DiagnosticEnvelope)
+- [Contract DiagnosticReference](Branch-main-Contract-DiagnosticReference)
+- [Contract DriftEvent](Branch-main-Contract-DriftEvent)
+- [Contract DryRunResult](Branch-main-Contract-DryRunResult)
+- [Contract EncodedState](Branch-main-Contract-EncodedState)
+- [Contract EscalationDecision](Branch-main-Contract-EscalationDecision)
+- [Contract ExecutionContext](Branch-main-Contract-ExecutionContext)
+- [Contract ExecutionStepResult](Branch-main-Contract-ExecutionStepResult)
+- [Contract FallbackDecision](Branch-main-Contract-FallbackDecision)
+- [Contract GenerationPlan](Branch-main-Contract-GenerationPlan)
+- [Contract HealResult](Branch-main-Contract-HealResult)
+- [Contract Invariant](Branch-main-Contract-Invariant)
+- [Contract JsonCanonicalizationRule](Branch-main-Contract-JsonCanonicalizationRule)
+- [Contract JsonDocumentReference](Branch-main-Contract-JsonDocumentReference)
+- [Contract JsonMutationOperation](Branch-main-Contract-JsonMutationOperation)
+- [Contract JsonPointer](Branch-main-Contract-JsonPointer)
+- [Contract MappingAmbiguity](Branch-main-Contract-MappingAmbiguity)
+- [Contract MappingResult](Branch-main-Contract-MappingResult)
+- [Contract ModuleManifest](Branch-main-Contract-ModuleManifest)
+- [Contract ObservedState](Branch-main-Contract-ObservedState)
+- [Contract ObservedSystemState](Branch-main-Contract-ObservedSystemState)
+- [Contract PolicyBundle](Branch-main-Contract-PolicyBundle)
+- [Contract PolicyDecision](Branch-main-Contract-PolicyDecision)
+- [Contract RealmIdentity](Branch-main-Contract-RealmIdentity)
+- [Contract RecoveryCategory](Branch-main-Contract-RecoveryCategory)
+- [Contract RecoveryOutcome](Branch-main-Contract-RecoveryOutcome)
+- [Contract RecoveryPlan](Branch-main-Contract-RecoveryPlan)
+- [Contract RecoveryStep](Branch-main-Contract-RecoveryStep)
+- [Contract RepairAction](Branch-main-Contract-RepairAction)
+- [Contract RepairPlan](Branch-main-Contract-RepairPlan)
+- [Contract RollbackPlan](Branch-main-Contract-RollbackPlan)
+- [Contract RollbackResult](Branch-main-Contract-RollbackResult)
+- [Contract RuleReference](Branch-main-Contract-RuleReference)
+- [Contract SafeHaltDecision](Branch-main-Contract-SafeHaltDecision)
+- [Contract SemanticDimensionBinding](Branch-main-Contract-SemanticDimensionBinding)
+- [Contract SemanticProjectionSpec](Branch-main-Contract-SemanticProjectionSpec)
+- [Contract StateValidityDiagnostic](Branch-main-Contract-StateValidityDiagnostic)
+- [Contract SurfaceDifference](Branch-main-Contract-SurfaceDifference)
+- [Contract SystemStateClass](Branch-main-Contract-SystemStateClass)
+- [Contract TopologyPlan](Branch-main-Contract-TopologyPlan)
+- [Contract TransitionDefinition](Branch-main-Contract-TransitionDefinition)
+- [Contract TransitionResult](Branch-main-Contract-TransitionResult)
+- [Contract VerificationPlan](Branch-main-Contract-VerificationPlan)
+- [Contract VerificationResult](Branch-main-Contract-VerificationResult)
 
-- `acceptance_execution_model.md`
-- `acceptance_targets.md`
-- `ash_conformance_targets.md`
-- `branch_alignment_targets.md`
-- `compliance_checklist.md`
-- `remediation_acceptance_targets.md`
-- `traceability_matrix.md`
+## Algorithms
 
-## Fixtures
+- [Algo PLANNED AGNOSTIC CORE FILE INDEX](Branch-main-Algo-PLANNED-AGNOSTIC-CORE-FILE-INDEX)
+- [Algo ash diagnostic evaluation](Branch-main-Algo-ash-diagnostic-evaluation)
+- [Algo audit](Branch-main-Algo-audit)
+- [Algo audit chain lifecycle](Branch-main-Algo-audit-chain-lifecycle)
+- [Algo axiom evaluation binding](Branch-main-Algo-axiom-evaluation-binding)
+- [Algo backup](Branch-main-Algo-backup)
+- [Algo backup lifecycle](Branch-main-Algo-backup-lifecycle)
+- [Algo codeword transformation binding](Branch-main-Algo-codeword-transformation-binding)
+- [Algo containment mode](Branch-main-Algo-containment-mode)
+- [Algo diagnostic chain integrity](Branch-main-Algo-diagnostic-chain-integrity)
+- [Algo drift analysis](Branch-main-Algo-drift-analysis)
+- [Algo execution and verification](Branch-main-Algo-execution-and-verification)
+- [Algo execution step lifecycle](Branch-main-Algo-execution-step-lifecycle)
+- [Algo fallback selection](Branch-main-Algo-fallback-selection)
+- [Algo generation materialization boundary](Branch-main-Algo-generation-materialization-boundary)
+- [Algo healing flow](Branch-main-Algo-healing-flow)
+- [Algo json canonicalization](Branch-main-Algo-json-canonicalization)
+- [Algo json path](Branch-main-Algo-json-path)
+- [Algo json pointer operations](Branch-main-Algo-json-pointer-operations)
+- [Algo mapping confidence evaluation](Branch-main-Algo-mapping-confidence-evaluation)
+- [Algo mapping failure handling](Branch-main-Algo-mapping-failure-handling)
+- [Algo mutation precondition check](Branch-main-Algo-mutation-precondition-check)
+- [Algo policy evaluation](Branch-main-Algo-policy-evaluation)
+- [Algo policy gate lifecycle](Branch-main-Algo-policy-gate-lifecycle)
+- [Algo realm identity binding](Branch-main-Algo-realm-identity-binding)
+- [Algo recovery blocked path escalation](Branch-main-Algo-recovery-blocked-path-escalation)
+- [Algo recovery category selection](Branch-main-Algo-recovery-category-selection)
+- [Algo recovery plan deterministic identity](Branch-main-Algo-recovery-plan-deterministic-identity)
+- [Algo recovery plan generation](Branch-main-Algo-recovery-plan-generation)
+- [Algo recovery step generation](Branch-main-Algo-recovery-step-generation)
+- [Algo repair planning](Branch-main-Algo-repair-planning)
+- [Algo rollback](Branch-main-Algo-rollback)
+- [Algo rollback lifecycle](Branch-main-Algo-rollback-lifecycle)
+- [Algo rule id validation](Branch-main-Algo-rule-id-validation)
+- [Algo safe halt semantics](Branch-main-Algo-safe-halt-semantics)
+- [Algo semantic projection](Branch-main-Algo-semantic-projection)
+- [Algo state admissibility binding](Branch-main-Algo-state-admissibility-binding)
+- [Algo state classification](Branch-main-Algo-state-classification)
+- [Algo state normalization](Branch-main-Algo-state-normalization)
+- [Algo state to ash mapping](Branch-main-Algo-state-to-ash-mapping)
+- [Algo surface difference generation](Branch-main-Algo-surface-difference-generation)
+- [Algo topology generation binding](Branch-main-Algo-topology-generation-binding)
+- [Algo transition registry binding](Branch-main-Algo-transition-registry-binding)
+- [Algo verification](Branch-main-Algo-verification)
+- [Algo verification plan generation](Branch-main-Algo-verification-plan-generation)
 
-- `fixtures/ash_conformance/README.md`
-- `desired_state.json`
-- `invalid_config.json`
-- `invariants.json`
-- `policy_blocked_config.json`
-- `repairable_config.json`
-- `scenario1_diff_semantically_stable.json`
-- `scenario2_no_diff_semantically_unstable.json`
-- `scenario3_correction_blocked_fallback_selected.json`
-- `scenario4_fallback_unavailable_containment.json`
-- `scenario5_containment_breach_safe_halt.json`
-- `scenario6_verification_failure_escalation.json`
-- `scenario7_policy_gate_block.json`
-- `valid_config.json`
+## Interfaces
+
+- [Interface IAshBindingProvider](Branch-main-Interface-IAshBindingProvider)
+- [Interface IAuditSink](Branch-main-Interface-IAuditSink)
+- [Interface IBackupProvider](Branch-main-Interface-IBackupProvider)
+- [Interface IConfigAdapter](Branch-main-Interface-IConfigAdapter)
+- [Interface IExecutionAdapter](Branch-main-Interface-IExecutionAdapter)
+- [Interface IFileSystem](Branch-main-Interface-IFileSystem)
+- [Interface IHealingEngine](Branch-main-Interface-IHealingEngine)
+- [Interface IPlatformMutationAdapter](Branch-main-Interface-IPlatformMutationAdapter)
+- [Interface IPlatformObservationAdapter](Branch-main-Interface-IPlatformObservationAdapter)
+- [Interface IPolicyGate](Branch-main-Interface-IPolicyGate)
+- [Interface ISemanticProjector](Branch-main-Interface-ISemanticProjector)
+- [Interface IVerificationAdapter](Branch-main-Interface-IVerificationAdapter)
+
+## Acceptance
+
+- [Acceptance acceptance execution model](Branch-main-Acceptance-acceptance-execution-model)
+- [Acceptance acceptance targets](Branch-main-Acceptance-acceptance-targets)
+- [Acceptance ash authority traceability matrix](Branch-main-Acceptance-ash-authority-traceability-matrix)
+- [Acceptance ash conformance targets](Branch-main-Acceptance-ash-conformance-targets)
+- [Acceptance ash invariant acceptance matrix](Branch-main-Acceptance-ash-invariant-acceptance-matrix)
+- [Acceptance ash source traceability](Branch-main-Acceptance-ash-source-traceability)
+- [Acceptance base design completion gates](Branch-main-Acceptance-base-design-completion-gates)
+- [Acceptance branch alignment targets](Branch-main-Acceptance-branch-alignment-targets)
+- [Acceptance compliance checklist](Branch-main-Acceptance-compliance-checklist)
+- [Acceptance diagnostic chain conformance](Branch-main-Acceptance-diagnostic-chain-conformance)
+- [Acceptance platform repo handoff acceptance](Branch-main-Acceptance-platform-repo-handoff-acceptance)
+- [Acceptance remediation acceptance targets](Branch-main-Acceptance-remediation-acceptance-targets)
+- [Acceptance traceability matrix](Branch-main-Acceptance-traceability-matrix)
