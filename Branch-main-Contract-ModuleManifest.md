@@ -1,0 +1,63 @@
+# Contract: Modulemanifest
+
+[Back to Branch Overview](Branch-main-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `main` |
+| Source | `specs/contracts/ModuleManifest.schema.json` |
+| Commit | `194c181637a9` |
+| Synced (UTC) | 2026-05-03T12:20:35Z |
+
+---
+
+## JSON Payload
+
+```json
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ModuleManifest",
+  "description": "Module metadata for Aeostara downstream conformance and execution modules.",
+  "type": "object",
+  "properties": {
+    "moduleID": {
+      "type": "string"
+    },
+    "displayName": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "semanticRole": {
+      "type": "string",
+      "enum": [
+        "STATE_NORMALIZATION",
+        "STATE_MAPPING",
+        "DIAGNOSTICS",
+        "CLASSIFICATION",
+        "RECOVERY_PLANNING",
+        "EXECUTION",
+        "FALLBACK",
+        "CONTAINMENT",
+        "SAFE_HALT",
+        "AUDIT"
+      ]
+    },
+    "supportedTargets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": ["moduleID", "displayName", "version", "semanticRole", "supportedTargets"],
+  "additionalProperties": false
+}
+```

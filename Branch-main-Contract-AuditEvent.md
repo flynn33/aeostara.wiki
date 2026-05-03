@@ -1,0 +1,73 @@
+# Contract: Auditevent
+
+[Back to Branch Overview](Branch-main-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `main` |
+| Source | `specs/contracts/AuditEvent.schema.json` |
+| Commit | `194c181637a9` |
+| Synced (UTC) | 2026-05-03T12:20:35Z |
+
+---
+
+## JSON Payload
+
+```json
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AuditEvent",
+  "description": "Audit trail event for ASH-aligned diagnosis, recovery, fallback, containment, safe-halt, and execution mechanics.",
+  "type": "object",
+  "properties": {
+    "eventID": {
+      "type": "string"
+    },
+    "eventType": {
+      "type": "string",
+      "enum": [
+        "ObservationCaptured",
+        "StateNormalized",
+        "StateMappedToAsh",
+        "DiagnosticEvaluated",
+        "StateClassified",
+        "RecoverabilityClassified",
+        "RecoveryPlanGenerated",
+        "PolicyGateBlocked",
+        "BackupCreated",
+        "ExecutionApplied",
+        "VerificationSucceeded",
+        "VerificationFailed",
+        "RollbackExecuted",
+        "FallbackSelected",
+        "ContainmentEntered",
+        "SafeHaltEntered",
+        "EscalationRaised"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "subjectReference": {
+      "type": "string"
+    },
+    "diagnosticKind": {
+      "type": "string",
+      "enum": ["STATE_VALIDITY", "RECOVERY", "FALLBACK", "CONTAINMENT", "SAFE_HALT"]
+    },
+    "ruleIDs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "details": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "required": ["eventID", "eventType", "timestamp", "subjectReference", "details"],
+  "additionalProperties": false
+}
+```

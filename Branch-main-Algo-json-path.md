@@ -1,0 +1,47 @@
+# Algorithm: Json Path
+
+[Back to Branch Overview](Branch-main-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `main` |
+| Source | `specs/algorithms/json_path.pseudo.md` |
+| Commit | `194c181637a9` |
+| Synced (UTC) | 2026-05-03T12:20:35Z |
+
+---
+
+## Source Content
+
+# JSON Path Operations (Execution Helper)
+
+Dot-path operations used by downstream execution algorithms and adapters inside the ASH-aligned flow.
+
+## get(obj, dotPath) -> value
+
+```text
+FUNCTION get(obj, dotPath):
+  keys = split(dotPath, ".")
+  current = obj
+  FOR EACH key IN keys:
+    IF current is not object OR key not in current:
+      RETURN null
+    current = current[key]
+  RETURN current
+END FUNCTION
+```
+
+## set(obj, dotPath, value)
+
+```text
+FUNCTION set(obj, dotPath, value):
+  keys = split(dotPath, ".")
+  current = obj
+  FOR i FROM 0 TO length(keys)-2:
+    key = keys[i]
+    IF key not in current OR current[key] is not object:
+      current[key] = {}
+    current = current[key]
+  current[keys[last]] = value
+END FUNCTION
+```
