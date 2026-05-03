@@ -1,20 +1,32 @@
-# Aeostara Knowledge Base
+# Aeostara Wiki
 
-> Comprehensive branch-scoped documentation synchronized from the repository.
+Aeostara is a downstream ASH-based product specification repository. ASH is the upstream semantic authority; Aeostara owns downstream conformance artifacts and execution mechanics.
 
-## Quick Start
+Current repository commit documented here: `194c181`
 
-1. Open the branch overview for the branch you are working in.
-2. Use Architecture/Specifications pages for semantic source tracing.
-3. Use API Reference pages for implementation-facing module details.
+## Start Here
 
-## Branch Dashboards
+- [Repository Overview](Repository-Overview)
+- [ASH Conformance](ASH-Conformance)
+- [Artifact Index](Artifact-Index)
+- [Acceptance and CI](Acceptance-and-CI)
+- [Branch and Platform Status](Branch-and-Platform-Status)
+- [Wiki Maintenance](Wiki-Maintenance)
+- [Main Branch Overview](Branch-main-Overview)
 
-| Branch | Overview | Last Sync (UTC) | Commit |
-|---|---|---|---|
-| `main` | [Open](Branch-main-Overview) | 2026-05-03T12:20:35Z | `194c181637a9 `|
+## Current Status
 
-## Automated Maintenance
+| Area | Current state |
+|---|---|
+| Remediation | Complete as of 2026-05-03 |
+| Authority model | ASH upstream, Aeostara downstream |
+| Contracts | 21 active schemas |
+| Algorithms | 19 active algorithm specs plus index |
+| Acceptance | 7 conformance scenarios |
+| Fixtures | ASH conformance and execution fixtures |
 
-Wiki content is maintained by the **Wiki Agent** workflow (`.github/workflows/wiki-sync.yml`).
-For branch-wide periodic refreshes, use the **Wiki Maintenance Sweep** workflow.
+## Required Decision Path
+
+`observe -> normalize -> map -> diagnose -> classify -> recoverability -> recovery-plan -> gate -> backup -> execute -> verify -> rollback/fallback/containment/safe-halt`
+
+Surface-difference evidence and actuator projections are authoritative downstream artifacts when generated through the ASH-aligned flow.

@@ -7,12 +7,19 @@
 - `AshSemanticState.schema.json`
 - `AuditEvent.schema.json`
 - `ContainmentDecision.schema.json`
+- `DesiredState.schema.json`
 - `DesiredSystemIntent.schema.json`
+- `DriftEvent.schema.json`
+- `EncodedState.schema.json`
 - `FallbackDecision.schema.json`
+- `Invariant.schema.json`
 - `ModuleManifest.schema.json`
+- `ObservedState.schema.json`
 - `ObservedSystemState.schema.json`
 - `RecoveryCategory.schema.json`
 - `RecoveryPlan.schema.json`
+- `RepairAction.schema.json`
+- `RepairPlan.schema.json`
 - `RollbackPlan.schema.json`
 - `SafeHaltDecision.schema.json`
 - `StateValidityDiagnostic.schema.json`
@@ -25,6 +32,7 @@
 - `audit.pseudo.md`
 - `backup.pseudo.md`
 - `containment_mode.pseudo.md`
+- `drift_analysis.pseudo.md`
 - `execution_and_verification.pseudo.md`
 - `fallback_selection.pseudo.md`
 - `healing_flow.pseudo.md`
@@ -32,6 +40,7 @@
 - `policy_evaluation.pseudo.md`
 - `recovery_category_selection.pseudo.md`
 - `recovery_plan_generation.pseudo.md`
+- `repair_planning.pseudo.md`
 - `rollback.pseudo.md`
 - `safe_halt_semantics.pseudo.md`
 - `state_classification.pseudo.md`
@@ -52,6 +61,11 @@
 ## Fixtures
 
 - `fixtures/ash_conformance/README.md`
+- `desired_state.json`
+- `invalid_config.json`
+- `invariants.json`
+- `policy_blocked_config.json`
+- `repairable_config.json`
 - `scenario1_diff_semantically_stable.json`
 - `scenario2_no_diff_semantically_unstable.json`
 - `scenario3_correction_blocked_fallback_selected.json`
@@ -59,10 +73,4 @@
 - `scenario5_containment_breach_safe_halt.json`
 - `scenario6_verification_failure_escalation.json`
 - `scenario7_policy_gate_block.json`
-
-## Removed from Active Tree
-
-- Transition contract schemas replaced by the current ASH-aligned contract surface
-- Diff/repair helper algorithm pages replaced by diagnosis-first recovery planning
-- Generic configuration fixtures replaced by ASH conformance scenario fixtures
-- Superseded remediation closeout and branch drift notes
+- `valid_config.json`

@@ -22,8 +22,8 @@ All validation commands passed after the 2026-05-03 remediation cleanup.
 
 | Gate | Script | Purpose |
 |---|---|---|
-| Schema validation | `ci/validate_schemas.py` | Requires the active schema set and rejects removed transition schemas |
-| Downstream conformance | `ci/compliance_checker.py` | Checks required docs, authority language, source safety, and cleanup gates |
+| Schema validation | `ci/validate_schemas.py` | Requires ASH semantic schemas and authoritative downstream schemas |
+| Downstream conformance | `ci/compliance_checker.py` | Checks required docs, authority language, source safety, and artifact gates |
 | Acceptance coverage | `ci/acceptance_runner.py` | Checks acceptance scenarios and traceability references |
 | Branch profile alignment | `ci/branch_alignment_checker.py` | Checks active branch profile requirements |
 

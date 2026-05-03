@@ -32,7 +32,7 @@ Profiles live in `branch_profiles/`:
 - `platform_macos.profile.json`
 - `platform_ios.profile.json`
 
-The main profile now requires 14 active contract schemas and forbids the removed transition artifacts.
+The main profile now requires 21 active contract schemas.
 
 ## Platform Readiness
 

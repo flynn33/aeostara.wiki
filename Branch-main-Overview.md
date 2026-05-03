@@ -118,7 +118,6 @@ flowchart LR
 
 ## Status
 
-- [Phase 5 Closeout](Branch-main-Status-PHASE-5-CLOSEOUT)
 - [Platform Status Matrix](Branch-main-Status-PLATFORM-STATUS-MATRIX)
 
 ## Repository Top-Level Folders

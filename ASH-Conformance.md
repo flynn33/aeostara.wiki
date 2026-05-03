@@ -22,8 +22,8 @@ Aeostara is conformant when:
 6. Fallback decisions are registry-driven.
 7. Containment and safe-halt behavior are explicit.
 8. Diagnostic artifacts are schema/taxonomy compatible.
-9. Superseded drift/diff contracts, helper algorithms, and configuration fixtures are absent.
-10. CI gates reject missing conformance artifacts and cleanup regressions.
+9. Observation, intent, encoding, evidence, actuator, repair, policy, and fixture artifacts are current ASH-built downstream specifications.
+10. CI gates reject missing conformance artifacts and semantic-authority regressions.
 
 ## Acceptance Scenarios
 

@@ -20,7 +20,7 @@ Update the wiki when any of these change:
 
 ## Cleanup Rule
 
-Do not keep pages that describe removed transition artifacts as current repository contents. If a removed artifact must be mentioned, describe it only as absent from the active tree.
+Keep pages aligned to the current ASH-built artifact surface. Do not document alternate semantic authority.
 
 ## Commit Rule
 
