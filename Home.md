@@ -1,23 +1,32 @@
-# Aeostara Knowledge Base
+# Aeostara Wiki
 
-> Comprehensive branch-scoped documentation synchronized from the repository.
+Aeostara is a downstream ASH-based product specification repository. ASH is the upstream semantic authority; Aeostara owns downstream conformance artifacts and execution mechanics.
 
-## Quick Start
+Current repository commit documented here: `fb67d36`
 
-1. Open the branch overview for the branch you are working in.
-2. Use Architecture/Specifications pages for semantic source tracing.
-3. Use API Reference pages for implementation-facing module details.
+## Start Here
 
-## Branch Dashboards
+- [Repository Overview](Repository-Overview)
+- [ASH Conformance](ASH-Conformance)
+- [Artifact Index](Artifact-Index)
+- [Acceptance and CI](Acceptance-and-CI)
+- [Branch and Platform Status](Branch-and-Platform-Status)
+- [Wiki Maintenance](Wiki-Maintenance)
 
-| Branch | Overview | Last Sync (UTC) | Commit |
-|---|---|---|---|
-| `main` | [Open](Branch-main-Overview) | 2026-05-03T11:56:06Z | `fb67d362b38d `|
-| `platform/ios` | [Open](Branch-platform__slash__ios-Overview) | 2026-05-03T05:32:26Z | `0c931a7cbac3 `|
-| `platform/macos` | [Open](Branch-platform__slash__macos-Overview) | 2026-05-03T05:32:25Z | `b992a4b7f7b0 `|
-| `platform/windows` | [Open](Branch-platform__slash__windows-Overview) | 2026-05-03T05:32:25Z | `0b5072181eb0 `|
+## Current Status
 
-## Automated Maintenance
+| Area | Current state |
+|---|---|
+| Remediation | Complete as of 2026-05-03 |
+| Authority model | ASH upstream, Aeostara downstream |
+| Contracts | 14 active schemas |
+| Algorithms | 17 active algorithm specs |
+| Acceptance | 7 conformance scenarios |
+| Fixtures | ASH conformance fixtures only |
+| Removed from active tree | Superseded transition contracts, diff/repair helper algorithms, configuration fixtures, and superseded remediation notes |
 
-Wiki content is maintained by the **Wiki Agent** workflow (`.github/workflows/wiki-sync.yml`).
-For branch-wide periodic refreshes, use the **Wiki Maintenance Sweep** workflow.
+## Required Decision Path
+
+`observe -> normalize -> map -> diagnose -> classify -> recoverability -> recovery-plan -> gate -> backup -> execute -> verify -> rollback/fallback/containment/safe-halt`
+
+Flattened observed-vs-intent comparison is execution evidence only. It is not semantic authority.
