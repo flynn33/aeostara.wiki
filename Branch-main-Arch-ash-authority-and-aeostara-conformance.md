@@ -6,8 +6,28 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/ash_authority_and_aeostara_conformance.md` |
-| Commit | `12b5efbfe557` |
-| Synced (UTC) | 2026-05-03T14:42:41Z |
+| Commit | `a8bea152e7f9` |
+| Synced (UTC) | 2026-05-03T14:54:58Z |
+
+## Visual Context
+
+> Architecture pages define ownership, authority, and dependency direction for the base design.
+
+```mermaid
+flowchart TB
+  ASH["ASH fixed authority"] --> Aeostara["Aeostara base design"]
+  Aeostara --> Contracts["Contracts and algorithms"]
+  Aeostara --> Handoff["Downstream handoff"]
+  Handoff --> Platforms["Windows / Mac / iOS repos"]
+```
+
+## Reading Checklist
+
+| Question | Where to look |
+|---|---|
+| Who owns the semantic decision? | Check the authority and boundary language. |
+| What is platform-neutral? | Find Aeostara-owned obligations. |
+| What moves downstream? | Find adapter, implementation, and deviation rules. |
 
 ---
 
@@ -23,7 +43,7 @@ Aeostara must not modify ASH, propose ASH changes, invent ASH alternatives, exte
 
 ## ASH Baseline
 
-- Upstream repository: `/Users/jim/AI/Codex/ASH-Pattern-System`
+- Upstream repository: `https://github.com/flynn33/ASH-Pattern-System`
 - Commit: `e123f5d7fdbb381179971f721a3292c31eb1cbc2`
 - Baseline document: `ASH_BASELINE_REFERENCE.md`
 

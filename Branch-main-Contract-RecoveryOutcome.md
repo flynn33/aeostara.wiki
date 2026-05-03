@@ -6,8 +6,29 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/RecoveryOutcome.schema.json` |
-| Commit | `12b5efbfe557` |
-| Synced (UTC) | 2026-05-03T14:42:41Z |
+| Commit | `a8bea152e7f9` |
+| Synced (UTC) | 2026-05-03T14:54:58Z |
+
+## Visual Context
+
+> Contract pages define the machine-checkable object shape that crosses a lifecycle boundary.
+
+```mermaid
+flowchart LR
+  Producer["Lifecycle producer"] --> Contract["Contract schema"]
+  Contract --> Example["Schema example"]
+  Example --> Validator["Schema validator"]
+  Contract --> Fixture["Conformance fixture output"]
+  Fixture --> Gate["Base-design gate"]
+```
+
+## Reading Checklist
+
+| Question | Where to look |
+|---|---|
+| Which lifecycle boundary uses it? | Read `description`, required fields, and linked references. |
+| What diagnostics are mandatory? | Inspect diagnostic reference fields and rule-reference links. |
+| How is it validated? | Compare this schema with `fixtures/schema_examples/` and conformance vectors. |
 
 ---
 

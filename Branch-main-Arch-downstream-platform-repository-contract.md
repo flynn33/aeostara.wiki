@@ -6,8 +6,28 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/downstream_platform_repository_contract.md` |
-| Commit | `12b5efbfe557` |
-| Synced (UTC) | 2026-05-03T14:42:41Z |
+| Commit | `a8bea152e7f9` |
+| Synced (UTC) | 2026-05-03T14:54:58Z |
+
+## Visual Context
+
+> Architecture pages define ownership, authority, and dependency direction for the base design.
+
+```mermaid
+flowchart TB
+  ASH["ASH fixed authority"] --> Aeostara["Aeostara base design"]
+  Aeostara --> Contracts["Contracts and algorithms"]
+  Aeostara --> Handoff["Downstream handoff"]
+  Handoff --> Platforms["Windows / Mac / iOS repos"]
+```
+
+## Reading Checklist
+
+| Question | Where to look |
+|---|---|
+| Who owns the semantic decision? | Check the authority and boundary language. |
+| What is platform-neutral? | Find Aeostara-owned obligations. |
+| What moves downstream? | Find adapter, implementation, and deviation rules. |
 
 ---
 

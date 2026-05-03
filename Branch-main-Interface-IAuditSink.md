@@ -6,8 +6,28 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/interfaces/IAuditSink.pseudo.md` |
-| Commit | `12b5efbfe557` |
-| Synced (UTC) | 2026-05-03T14:42:41Z |
+| Commit | `a8bea152e7f9` |
+| Synced (UTC) | 2026-05-03T14:54:58Z |
+
+## Visual Context
+
+> Interface pages describe adapter boundaries that platform repos implement without changing base semantics.
+
+```mermaid
+flowchart LR
+  Base["Aeostara contract"] --> Interface["Interface boundary"]
+  Interface --> Native["Platform-native module"]
+  Native --> Result["Contract result"]
+  Result --> Diagnostics["Diagnostics and audit"]
+```
+
+## Reading Checklist
+
+| Question | Where to look |
+|---|---|
+| What must the adapter provide? | Read purpose and boundary rules. |
+| Which contracts flow through it? | Look for named input/output schemas. |
+| Where can platform behavior vary? | Only behind the boundary, never in base semantics. |
 
 ---
 

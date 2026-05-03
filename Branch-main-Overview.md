@@ -1,21 +1,69 @@
 # main Branch Wiki
 
-> Downstream conformance/specification authority branch
+> Platform-agnostic Aeostara base-design authority
+
+## Base-Design Navigation
+
+```mermaid
+flowchart TB
+  ASH["ASH Pattern System<br/>fixed upstream authority"] --> Base["Aeostara<br/>platform-agnostic base design"]
+  Base --> Contracts["Contract schemas"]
+  Base --> Algorithms["Deterministic algorithms"]
+  Base --> Fixtures["Expected-output fixtures"]
+  Base --> Handoff["Platform repo handoff"]
+  Contracts --> CI["Base conformance CI"]
+  Algorithms --> CI
+  Fixtures --> CI
+  Handoff --> Platforms["Windows / Mac / iOS repos"]
+```
+
+## Healing Lifecycle
+
+```mermaid
+flowchart LR
+  Observe["Observe JSON config"] --> Normalize["Normalize"]
+  Normalize --> Project["Project semantic dimensions"]
+  Project --> Bind["Bind to ASH state"]
+  Bind --> Diagnose["Diagnose"]
+  Diagnose --> Classify["Classify"]
+  Classify --> Recover["Recoverability"]
+  Recover --> Plan["Recovery plan"]
+  Plan --> Policy["Policy gate"]
+  Policy --> Backup["Backup"]
+  Backup --> Execute["Execute"]
+  Execute --> Verify["Verify"]
+  Verify --> Outcome["Rollback / fallback / containment / safe halt"]
+  Outcome --> Audit["Diagnostic + audit chain"]
+```
+
+## Conformance Gate Logic
+
+```mermaid
+flowchart LR
+  Schemas["Schemas + examples"] --> Runner["conformance_runner.py"]
+  Fixtures["Fixture vectors"] --> Runner
+  Trace["ASH traceability"] --> Runner
+  Json["JSON semantics"] --> Runner
+  Diag["Diagnostic chain"] --> Runner
+  Recovery["Recovery consistency"] --> Runner
+  Handoff["Downstream handoff"] --> Runner
+  Runner --> Judgment["CONFORMANT / CAVEATS / NON-CONFORMANT"]
+```
 
 ## Snapshot
 
 | Property | Value |
 |---|---|
 | Branch | `main` |
-| Commit | `12b5efbfe557` |
-| Synced (UTC) | 2026-05-03T14:42:41Z |
-| Profile | Downstream conformance/specification authority branch |
+| Commit | `a8bea152e7f9` |
+| Synced (UTC) | 2026-05-03T14:54:58Z |
+| Profile | Platform-agnostic Aeostara base-design authority |
 
-## Branch Map
+## Authority Map
 
 ```mermaid
 flowchart LR
-  ASH["ASH Upstream Authority"] --> MAIN["aeostara main (conformance)"]
+  ASH["ASH Upstream Authority"] --> MAIN["Aeostara base design"]
   MAIN --> BRANCH["main"]
 ```
 
@@ -36,10 +84,6 @@ flowchart LR
 - [Changelog](Branch-main-Core-CHANGELOG)
 - [License](Branch-main-Core-LICENSE)
 - [Remediation Status](Branch-main-Core-REMEDIATION-STATUS)
-
-## Platform
-
-- [Governance Policy](Branch-main-Policy-agentic-coding-policy)
 
 ## Architecture
 
