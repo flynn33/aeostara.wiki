@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/interfaces/IPolicyGate.pseudo.md` |
 | Commit | `a8bea152e7f9` |
-| Synced (UTC) | 2026-05-21T05:47:19Z |
+| Synced (UTC) | 2026-05-22T05:45:12Z |
 
 ## Visual Context
 
