@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/compliance_rules.md` |
-| Commit | `a8bea152e7f9` |
-| Synced (UTC) | 2026-05-31T05:49:29Z |
+| Commit | `5b2aac39fcf8` |
+| Synced (UTC) | 2026-05-31T11:22:29Z |
 
 ## Visual Context
 
