@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/architecture/downstream_platform_repository_contract.md` |
 | Commit | `a8bea152e7f9` |
-| Synced (UTC) | 2026-05-26T05:46:02Z |
+| Synced (UTC) | 2026-05-31T05:49:29Z |
 
 ## Visual Context
 
