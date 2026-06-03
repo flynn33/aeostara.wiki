@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/interfaces/IAuditSink.pseudo.md` |
 | Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-02T05:59:20Z |
+| Synced (UTC) | 2026-06-03T06:03:03Z |
 
 ## Visual Context
 
