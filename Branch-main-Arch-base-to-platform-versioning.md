@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/architecture/base_to_platform_versioning.md` |
 | Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-04T06:01:36Z |
+| Synced (UTC) | 2026-06-05T05:50:06Z |
 
 ## Visual Context
 
