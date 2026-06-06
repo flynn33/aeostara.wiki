@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/algorithms/fallback_selection.pseudo.md` |
 | Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-05T05:50:06Z |
+| Synced (UTC) | 2026-06-06T05:40:01Z |
 
 ## Visual Context
 
