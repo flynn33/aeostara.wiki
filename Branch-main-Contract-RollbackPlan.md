@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/contracts/RollbackPlan.schema.json` |
 | Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-07T05:52:45Z |
+| Synced (UTC) | 2026-06-08T06:00:53Z |
 
 ## Visual Context
 
