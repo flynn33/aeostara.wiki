@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/contracts/JsonDocumentReference.schema.json` |
 | Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-08T06:00:53Z |
+| Synced (UTC) | 2026-06-09T05:46:49Z |
 
 ## Visual Context
 
