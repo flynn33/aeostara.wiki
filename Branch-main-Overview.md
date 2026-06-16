@@ -56,7 +56,7 @@ flowchart LR
 |---|---|
 | Branch | `main` |
 | Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-15T06:09:23Z |
+| Synced (UTC) | 2026-06-16T06:13:50Z |
 | Profile | Platform-agnostic Aeostara base-design authority |
 
 ## Authority Map
