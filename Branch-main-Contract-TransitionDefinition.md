@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/contracts/TransitionDefinition.schema.json` |
 | Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-19T06:05:06Z |
+| Synced (UTC) | 2026-06-20T05:49:16Z |
 
 ## Visual Context
 
