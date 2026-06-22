@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `PLATFORM_STATUS_MATRIX.md` |
-| Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-22T06:11:20Z |
+| Commit | `02f43ca9be34` |
+| Synced (UTC) | 2026-06-22T10:44:16Z |
 
 ## Visual Context
 
@@ -34,14 +34,14 @@ flowchart TB
 
 # Downstream Platform Status Matrix
 
-This matrix is a downstream tracking template. It is not an active Aeostara base-design completion gate.
+This matrix records the downstream repository split. It is not an active Aeostara base-design completion gate.
 
 Aeostara completion does not require native Windows, Mac, or iOS source files. Platform repositories consume Aeostara and report their own implementation status using the handoff templates under `templates/platform_repo/`.
 
 | Downstream repo | Aeostara version pin | Required adapters mapped | Required contracts implemented | Fixtures passed | Deviations logged | Judgment |
 |---|---|---:|---:|---:|---:|---|
-| Windows implementation repo | TBD by downstream repo | TBD | TBD | TBD | TBD | TBD |
-| Mac implementation repo | TBD by downstream repo | TBD | TBD | TBD | TBD | TBD |
-| iOS implementation repo | TBD by downstream repo | TBD | TBD | TBD | TBD | TBD |
+| `flynn33/Aeostara-Windows:main` | `v1.0.0` | Destination-owned | Destination-owned | Destination-owned | Destination-owned | Runtime judgment is independent of base release |
+| `flynn33/Aeostara-Mac-iOS:platform/macos` | `v1.0.0` | Destination-owned | Destination-owned | Destination-owned | Destination-owned | Runtime judgment is independent of base release |
+| `flynn33/Aeostara-Mac-iOS:platform/ios` | `v1.0.0` | Destination-owned | Destination-owned | Destination-owned | Destination-owned | Runtime judgment is independent of base release |
 
 A downstream repo may record platform limitations as caveats or deviations. It may not redefine Aeostara base semantics.

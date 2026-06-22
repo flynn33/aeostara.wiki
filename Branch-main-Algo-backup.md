@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/algorithms/backup.pseudo.md` |
-| Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-22T06:11:20Z |
+| Commit | `02f43ca9be34` |
+| Synced (UTC) | 2026-06-22T10:44:16Z |
 
 ## Visual Context
 
@@ -36,4 +36,10 @@ flowchart LR
 
 # Backup
 
-Use `backup_lifecycle.pseudo.md` as normative. Backup records must include source hash, storage reference, status, diagnostics, and escalation on failure.
+## Superseded Algorithm Notice
+
+This file is retained only as historical traceability. It is not an active algorithm and must not be referenced by interfaces, acceptance gates, conformance fixtures, handoff documents, or release claims.
+
+Active replacement: `backup_lifecycle.pseudo.md`.
+
+Downstream implementations must use the active replacement and its DiagnosticEnvelope, AuditEvent, failure, and side-effect rules. This superseded notice introduces no contract fields, enum values, lifecycle phases, ASH coordinates, or execution behavior.

@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/acceptance/ash_source_traceability.md` |
-| Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-22T06:11:20Z |
+| Commit | `02f43ca9be34` |
+| Synced (UTC) | 2026-06-22T10:44:16Z |
 
 ## Visual Context
 

@@ -5,9 +5,9 @@
 | Field | Value |
 |---|---|
 | Branch | `main` |
-| Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-22T06:11:20Z |
-| Total Spec Files | 159 |
+| Commit | `02f43ca9be34` |
+| Synced (UTC) | 2026-06-22T10:44:16Z |
+| Total Spec Files | 161 |
 
 ---
 
@@ -71,6 +71,8 @@
 - `specs/algorithms/transition_registry_binding.pseudo.md`
 - `specs/algorithms/verification.pseudo.md`
 - `specs/algorithms/verification_plan_generation.pseudo.md`
+- `specs/architecture/adr/ADR-001-base-design-completion.md`
+- `specs/architecture/adr/ADR-002-platform-repository-separation.md`
 - `specs/architecture/ash_authority_and_aeostara_conformance.md`
 - `specs/architecture/base_to_platform_versioning.md`
 - `specs/architecture/branch_alignment_contract.md`

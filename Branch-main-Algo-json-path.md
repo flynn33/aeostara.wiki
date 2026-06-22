@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/algorithms/json_path.pseudo.md` |
-| Commit | `5b2aac39fcf8` |
-| Synced (UTC) | 2026-06-22T06:11:20Z |
+| Commit | `02f43ca9be34` |
+| Synced (UTC) | 2026-06-22T10:44:16Z |
 
 ## Visual Context
 
@@ -34,8 +34,12 @@ flowchart LR
 
 ## Source Content
 
-# JSON Path - Superseded
+# Json Path
 
-This legacy dot-path helper is superseded by `json_pointer_operations.pseudo.md`.
+## Superseded Algorithm Notice
 
-Normative Aeostara JSON addressing uses JSON Pointer-compatible operations, preserves missing versus `null`, supports object keys containing dots, supports arrays, and requires mutation preconditions.
+This file is retained only as historical traceability. It is not an active algorithm and must not be referenced by interfaces, acceptance gates, conformance fixtures, handoff documents, or release claims.
+
+Active replacement: `json_pointer_operations.pseudo.md`.
+
+Downstream implementations must use the active replacement and its DiagnosticEnvelope, AuditEvent, failure, and side-effect rules. This superseded notice introduces no contract fields, enum values, lifecycle phases, ASH coordinates, or execution behavior.
