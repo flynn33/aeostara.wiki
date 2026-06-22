@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `CHANGELOG.md` |
-| Commit | `b51ef8d018e8` |
-| Synced (UTC) | 2026-06-22T10:50:58Z |
+| Commit | `dfa401fa1826` |
+| Synced (UTC) | 2026-06-22T10:59:01Z |
 
 ## Visual Context
 
@@ -35,6 +35,21 @@ flowchart TB
 # Changelog
 
 All notable changes to Aeostara will be documented in this file.
+
+## [1.0.0] - 2026-06-22
+
+### Features
+
+- complete base closeout and repository split
+
+### Documentation
+
+- update changelog and readme for v1.0.0
+
+### Other
+
+- normalize closeout evidence paths
+
 
 ## [1.0.0] - 2026-06-22
 
