@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/acceptance/ash_authority_traceability_matrix.md` |
 | Commit | `774b981ef226` |
-| Synced (UTC) | 2026-06-22T11:04:49Z |
+| Synced (UTC) | 2026-06-23T05:46:14Z |
 
 ## Visual Context
 
