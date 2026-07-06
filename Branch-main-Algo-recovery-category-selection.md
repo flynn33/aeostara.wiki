@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/algorithms/recovery_category_selection.pseudo.md` |
 | Commit | `774b981ef226` |
-| Synced (UTC) | 2026-07-05T05:44:49Z |
+| Synced (UTC) | 2026-07-06T05:48:45Z |
 
 ## Visual Context
 
