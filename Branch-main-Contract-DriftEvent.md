@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/contracts/DriftEvent.schema.json` |
 | Commit | `774b981ef226` |
-| Synced (UTC) | 2026-07-06T05:48:45Z |
+| Synced (UTC) | 2026-07-07T05:46:00Z |
 
 ## Visual Context
 
