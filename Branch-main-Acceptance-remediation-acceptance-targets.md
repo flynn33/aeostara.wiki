@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/acceptance/remediation_acceptance_targets.md` |
 | Commit | `774b981ef226` |
-| Synced (UTC) | 2026-07-11T05:22:56Z |
+| Synced (UTC) | 2026-07-12T05:31:51Z |
 
 ## Visual Context
 
