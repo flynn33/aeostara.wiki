@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/algorithms/axiom_evaluation_binding.pseudo.md` |
 | Commit | `774b981ef226` |
-| Synced (UTC) | 2026-07-13T05:33:10Z |
+| Synced (UTC) | 2026-07-14T05:14:42Z |
 
 ## Visual Context
 
