@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/acceptance/ash_conformance_targets.md` |
 | Commit | `774b981ef226` |
-| Synced (UTC) | 2026-07-15T05:15:27Z |
+| Synced (UTC) | 2026-07-16T05:21:41Z |
 
 ## Visual Context
 
