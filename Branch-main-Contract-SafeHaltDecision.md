@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/contracts/SafeHaltDecision.schema.json` |
 | Commit | `774b981ef226` |
-| Synced (UTC) | 2026-07-17T05:23:12Z |
+| Synced (UTC) | 2026-07-18T05:11:33Z |
 
 ## Visual Context
 
