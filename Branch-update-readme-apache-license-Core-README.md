@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `update-readme-apache-license` |
 | Source | `README.md` |
-| Commit | `372923184041` |
-| Synced (UTC) | 2026-07-22T23:24:23Z |
+| Commit | `9d8cbaeb5f3f` |
+| Synced (UTC) | 2026-07-22T23:24:34Z |
 
 ## Visual Context
 
@@ -126,4 +126,7 @@ python3 ci/program_closeout_runner.py . --online
 
 ## License
 
-Copyright (c) 2026 James Daley. All Rights Reserved. Proprietary. See [LICENSE.md](LICENSE.md).
+Copyright 2026 James Daley
+
+This project is licensed under the Apache License, Version 2.0.
+See the [LICENSE](LICENSE) file for the full terms.
