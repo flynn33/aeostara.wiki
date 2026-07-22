@@ -1,0 +1,45 @@
+# Algorithm: Drift Analysis
+
+[Back to Branch Overview](Branch-add-apache-2.0-license-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `add-apache-2.0-license` |
+| Source | `specs/algorithms/drift_analysis.pseudo.md` |
+| Commit | `774b981ef226` |
+| Synced (UTC) | 2026-07-22T22:54:49Z |
+
+## Visual Context
+
+> Algorithm pages define deterministic platform-neutral behavior that downstream repos implement behind native adapters.
+
+```mermaid
+flowchart LR
+  Input["Input contract"] --> Preconditions["Preconditions"]
+  Preconditions --> Decision["Deterministic decision"]
+  Decision --> Output["Output contract"]
+  Decision --> Diagnostic["Diagnostic envelope"]
+  Diagnostic --> Audit["Audit chain"]
+```
+
+## Reading Checklist
+
+| Question | Where to look |
+|---|---|
+| What is deterministic? | Read the pseudocode branch table and preconditions. |
+| What blocks unsafe behavior? | Look for blocked, ambiguous, policy, or precondition paths. |
+| How is the decision reconstructable? | Trace diagnostic and audit requirements. |
+
+---
+
+## Source Content
+
+# Drift Analysis
+
+## Superseded Algorithm Notice
+
+This file is retained only as historical traceability. It is not an active algorithm and must not be referenced by interfaces, acceptance gates, conformance fixtures, handoff documents, or release claims.
+
+Active replacement: `surface_difference_generation.pseudo.md`.
+
+Downstream implementations must use the active replacement and its DiagnosticEnvelope, AuditEvent, failure, and side-effect rules. This superseded notice introduces no contract fields, enum values, lifecycle phases, ASH coordinates, or execution behavior.

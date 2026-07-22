@@ -53,6 +53,7 @@ flowchart LR
 
 | Branch | Overview | Last Sync (UTC) | Commit |
 |---|---|---|---|
+| `add-apache-2.0-license` | [Open](Branch-add-apache-2.0-license-Overview) | 2026-07-22T22:54:49Z | `774b981ef226 `|
 | `main` | [Open](Branch-main-Overview) | 2026-07-22T05:27:41Z | `774b981ef226 `|
 
 ## Maintenance
