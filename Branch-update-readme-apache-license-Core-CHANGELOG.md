@@ -1,0 +1,78 @@
+# Changelog
+
+[Back to Branch Overview](Branch-update-readme-apache-license-Overview)
+
+| Field | Value |
+|---|---|
+| Branch | `update-readme-apache-license` |
+| Source | `CHANGELOG.md` |
+| Commit | `372923184041` |
+| Synced (UTC) | 2026-07-22T23:24:23Z |
+
+## Visual Context
+
+> This page is part of the base-design evidence set and should be read in authority-stack order.
+
+```mermaid
+flowchart TB
+  ASH["ASH authority"] --> Aeostara["Aeostara base design"]
+  Aeostara --> Evidence["Contracts, algorithms, fixtures, CI"]
+  Evidence --> Handoff["Downstream implementation handoff"]
+```
+
+## Reading Checklist
+
+| Question | Where to look |
+|---|---|
+| What role does this page play? | Read the summary and source content. |
+| What does it constrain? | Trace named contracts, algorithms, fixtures, or handoff docs. |
+| How is it checked? | Use the linked CI and conformance artifacts. |
+
+---
+
+## Source Content
+
+# Changelog
+
+All notable changes to Aeostara will be documented in this file.
+
+## [1.0.0] - 2026-06-22
+
+### Changed - Final Base Closeout
+
+- Completed the platform-agnostic base design release gate set with semantic schema examples, executable fixture validation, interface implementability checks, algorithm completeness checks, lifecycle execution checks, workflow integrity checks, deterministic release packaging, and release readiness validation.
+- Split native platform realizations into `flynn33/Aeostara-Windows` and `flynn33/Aeostara-Mac-iOS` with source archive tags, verified Git bundles, destination import tags, base pins, migration provenance, and repository-separation evidence.
+- Relocated reusable platform branch profile material into `templates/platform_repo/branch_profiles/` so the agnostic source repository treats only `main` as its active base-design branch.
+- Normalized closeout evidence paths, repository audit protection checks, and release automation so `v1.0.0` remains the sole final base release tag for this closeout.
+
+## [0.5.1] - 2026-05-03
+
+### Changed - ASH Pattern System Rebuild
+
+- Rebuilt observation, intent, encoding, evidence, actuator, repair, policy, and fixture artifacts as current ASH Pattern System downstream specifications.
+- Updated schema validation to require both ASH semantic contracts and authoritative downstream contracts.
+- Updated conformance policy, acceptance targets, and branch profile checks for the rebuilt artifact surface.
+
+## [0.5.0] - 2026-05-03
+
+### Changed - Remediation Status
+
+- Marked downstream ASH conformance remediation complete.
+- Updated repository docs, acceptance targets, and governance policy for the completed ASH rebuild posture.
+
+## [0.4.1] - 2026-04-11
+
+### Changed - Branch Alignment Enforcement
+
+- Added branch alignment contract and targets.
+- Added branch profile contracts for the base branch and legacy platform-specific branches.
+- Added branch-level invariant validation through `ci/branch_alignment_checker.py`.
+- Updated conformance workflows for main and platform branches.
+
+## [0.4.0] - 2026-04-11
+
+### Changed - ASH Downstream Conformance Remediation
+
+- Established ASH as upstream semantic authority and Aeostara as downstream conformance scope.
+- Rebuilt the contract, algorithm, acceptance, traceability, and CI layers around diagnosis-first ASH conformance.
+- Updated governance policy to enforce downstream ASH conformance posture.
