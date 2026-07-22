@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/RuleReference.schema.json` |
-| Commit | `774b981ef226` |
-| Synced (UTC) | 2026-07-22T05:27:41Z |
+| Commit | `372923184041` |
+| Synced (UTC) | 2026-07-22T23:15:26Z |
 
 ## Visual Context
 
