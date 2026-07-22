@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/native_target_architecture.md` |
-| Commit | `372923184041` |
-| Synced (UTC) | 2026-07-22T23:15:26Z |
+| Commit | `e81ac23e0302` |
+| Synced (UTC) | 2026-07-22T23:33:30Z |
 
 ## Visual Context
 

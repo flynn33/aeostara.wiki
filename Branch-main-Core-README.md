@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `README.md` |
-| Commit | `372923184041` |
-| Synced (UTC) | 2026-07-22T23:15:26Z |
+| Commit | `e81ac23e0302` |
+| Synced (UTC) | 2026-07-22T23:33:30Z |
 
 ## Visual Context
 
@@ -126,4 +126,7 @@ python3 ci/program_closeout_runner.py . --online
 
 ## License
 
-Copyright (c) 2026 James Daley. All Rights Reserved. Proprietary. See [LICENSE.md](LICENSE.md).
+Copyright 2026 James Daley
+
+This project is licensed under the Apache License, Version 2.0.
+See the [LICENSE](LICENSE) file for the full terms.
