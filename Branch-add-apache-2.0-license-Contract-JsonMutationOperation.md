@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `add-apache-2.0-license` |
 | Source | `specs/contracts/JsonMutationOperation.schema.json` |
-| Commit | `774b981ef226` |
-| Synced (UTC) | 2026-07-22T22:55:04Z |
+| Commit | `4347938e1851` |
+| Synced (UTC) | 2026-07-22T22:55:14Z |
 
 ## Visual Context
 
