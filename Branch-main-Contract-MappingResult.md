@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/MappingResult.schema.json` |
-| Commit | `e81ac23e0302` |
-| Synced (UTC) | 2026-07-25T05:24:04Z |
+| Commit | `ca325269bc06` |
+| Synced (UTC) | 2026-07-25T19:16:39Z |
 
 ## Visual Context
 
