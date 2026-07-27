@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/repo_role_and_scope.md` |
-| Commit | `c28f854feb6e` |
-| Synced (UTC) | 2026-07-27T19:03:52Z |
+| Commit | `5062eb2adec4` |
+| Synced (UTC) | 2026-07-27T19:18:13Z |
 
 ## Visual Context
 

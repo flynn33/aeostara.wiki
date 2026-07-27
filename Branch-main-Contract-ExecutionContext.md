@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/ExecutionContext.schema.json` |
-| Commit | `c28f854feb6e` |
-| Synced (UTC) | 2026-07-27T19:03:52Z |
+| Commit | `5062eb2adec4` |
+| Synced (UTC) | 2026-07-27T19:18:13Z |
 
 ## Visual Context
 
