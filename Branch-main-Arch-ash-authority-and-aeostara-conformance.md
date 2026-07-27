@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/architecture/ash_authority_and_aeostara_conformance.md` |
-| Commit | `ca325269bc06` |
-| Synced (UTC) | 2026-07-27T05:34:47Z |
+| Commit | `c28f854feb6e` |
+| Synced (UTC) | 2026-07-27T19:03:52Z |
 
 ## Visual Context
 
