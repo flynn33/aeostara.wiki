@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/contracts/PolicyDecision.schema.json` |
-| Commit | `325a101e934c` |
-| Synced (UTC) | 2026-07-29T18:51:19Z |
+| Commit | `7b143b9c1a2d` |
+| Synced (UTC) | 2026-07-29T18:53:02Z |
 
 ## Visual Context
 
