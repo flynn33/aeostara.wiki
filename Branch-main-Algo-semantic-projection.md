@@ -6,8 +6,8 @@
 |---|---|
 | Branch | `main` |
 | Source | `specs/algorithms/semantic_projection.pseudo.md` |
-| Commit | `7b143b9c1a2d` |
-| Synced (UTC) | 2026-07-29T18:53:02Z |
+| Commit | `b4515a6f172d` |
+| Synced (UTC) | 2026-07-29T18:53:10Z |
 
 ## Visual Context
 
