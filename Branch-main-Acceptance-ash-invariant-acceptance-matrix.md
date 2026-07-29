@@ -7,7 +7,7 @@
 | Branch | `main` |
 | Source | `specs/acceptance/ash_invariant_acceptance_matrix.md` |
 | Commit | `782bc6556782` |
-| Synced (UTC) | 2026-07-28T05:24:39Z |
+| Synced (UTC) | 2026-07-29T05:29:43Z |
 
 ## Visual Context
 
